@@ -7,6 +7,8 @@ Group of students:
 
 ## QUẢN LÝ DỊCH VỤ CHO THUÊ BOARD GAME
 ### Mục lục:
-I. Giới thiệu bài toán cần giải quyết
-II. Mô tả quy trình thực hiện các công việc chính
-III. Xác định yêu cầu và mô hình hóa yêu cầu
+<p>I. Giới thiệu bài toán cần giải quyết</p>
+<p>II. Mô tả quy trình thực hiện các công việc chính</p>
+<p>III. Xác định yêu cầu và mô hình hóa yêu cầu</p>
+
+
