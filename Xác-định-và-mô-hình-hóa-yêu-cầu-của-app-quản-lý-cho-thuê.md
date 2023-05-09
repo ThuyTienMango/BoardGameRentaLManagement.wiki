@@ -1,5 +1,5 @@
 ### Thiết kế app quản lý thuê boardgame:
-#### 2.1 User stories:
+#### 1 User stories:
 
 #### * Chủ cửa hàng:
 <p>- Với tư cách là chủ cửa hàng, tôi muốn biết thông tin khách hàng bao gồm: Thông tin khách hàng, Điểm tích luỹ, Lịch sử thuê, Hiện đang thuê, Săp hết hạn thuê để tiện cho việc chăm sóc và quản lý. </p>
@@ -11,7 +11,7 @@
 
 - Các thông tin cần báo cáo về tài chính: tổng doanh thu được tính theo tháng, ngân sách được chi ra để bảo hành hoặc mua boardgame mới, các chi phí quản lí trang web, dịch vụ,...
 
-#### 2.2 Product Backlog: 
+#### 2 Product Backlog: 
 > Quản lý danh sách boardgame của cửa hàng: 
 
 - Danh sách chung của boardgame (tên, nhà sản xuất, thể loại, giá gốc), ngày nhập, giá thuê, tình trạng.
