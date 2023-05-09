@@ -1,5 +1,3 @@
-### II. Xác định và mô hình hóa yêu cầu
-
 ### 1. Thiết kế website thương mại điện tử:
 #### 1.1 User Stories:
 
