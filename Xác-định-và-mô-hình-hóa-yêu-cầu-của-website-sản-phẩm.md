@@ -1,5 +1,5 @@
-### 1. Thiết kế website thương mại điện tử:
-#### 1.1 User Stories:
+### Thiết kế website thương mại điện tử:
+#### 1 User Stories:
 
 #### * Khách hàng:
 <p> - Với tư cách khách hàng, tôi muốn biết thông tin chi tiết của các boardgame mà tôi dự định thuê bao gồm: số lượng còn lại, giá thuê, thông tin chi tiết, tình trạng hiện tại, đánh giá của những khách hàng trước.</p>
@@ -15,7 +15,7 @@
 <p> - Với tư cách là chủ cửa hàng, tôi muốn có thể nhìn thấy boardgame được khách đặt cọc để chuẩn bị.</p>
 <p> - Với tư cách là chủ cửa hàng, tôi muốn nhìn thấy các feedback của khách hàng trên website của mình để phục vụ khách hàng tốt hơn. </p>
 
-#### 1.2 Product Backlog:
+#### 2 Product Backlog:
 > Hiển thị danh sách boardgame
 <p>Màn hình hiển thị danh sách các boardgame đồng thời một số nội dung tiêu biểu của mỗi boardgame: tên boardgame, số lượt thích, giá thuê.</p>
 
