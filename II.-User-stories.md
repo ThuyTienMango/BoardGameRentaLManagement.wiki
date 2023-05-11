@@ -22,7 +22,7 @@
 <p>1.14 Với tư cách chủ cửa hàng, tôi muốn biết toàn bộ thông tin khách hàng để tiện cho việc chăm sóc và quản lý. </p>
 
 
-2. App quản lý cho thuê boardgame: 
+## 2. App quản lý cho thuê boardgame: 
 ### Danh mục userstories:
 #### * Chủ cửa hàng
 <p>2.1 Với tư cách chủ cửa hàng, tôi muốn biết thông tin khách hàng</p>
