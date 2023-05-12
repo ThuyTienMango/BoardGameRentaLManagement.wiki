@@ -36,8 +36,36 @@
 
 # 3. TÍNH NĂNG HỒ SƠ CÁ NHÂN VÀ KHÁCH HÀNG
 ## User stories:
+### * Khách hàng:
+8. Với tư cách khách hàng, tôi muốn xem được các boardgame đã thuê của mình.
 
 ***
 
 # 4. TÍNH NĂNG QUẢN LÝ DOANH NGHIỆP
 ## User stories:
+### * Chủ cửa hàng:
+3. Với tư cách chủ cửa hàng, tôi cần một số chức năng xử lý yêu cầu về đơn hàng ví dụ: xác nhận, cập nhật thông tin đã thanh toán, đã đặt cọc, chưa thanh toán...
+
+4. Với tư cách chủ cửa hàng, tôi muốn biết toàn bộ thông tin khách hàng để tiện cho việc chăm sóc và quản lý.
+
+5. Với tư cách chủ cửa hàng, tôi muốn có giao diện quản lý dễ sử dụng để tạo và quản lý danh sách boardgame.
+
+6. Với tư cách chủ cửa hàng, tôi muốn thêm, chỉnh sửa và xóa boardgame khỏi danh sách để cập nhật thông tin sản phẩm.
+
+7. Với tư cách chủ cửa hàng, tôi muốn quản lý hàng tồn kho hiệu quả.
+
+8. Với tư cách chủ cửa hàng, tôi muốn xem tổng quan về lịch sử thuê boardgame để phân tích thông tin kinh doanh.
+
+9. Với tư cách chủ cửa hàng, tôi muốn xem danh sách đơn hàng thuê boardgame để quản lý quá trình thuê và trả hàng.
+
+10. Với tư cách chủ cửa hàng, tôi muốn tạo báo cáo về doanh thu và lợi nhuận từ việc cho thuê boardgame.
+
+11. Với tư cách chủ cửa hàng, tôi muốn nhận thông báo về các đơn hàng đặt cọc thuê mới để có thể xử lý và chuẩn bị hàng.
+
+12. Với tư cách chủ cửa hàng, tôi muốn theo dõi trạng thái trả hàng để xác nhận và cập nhật hàng tồn kho.
+
+13. Với tư cách chủ cửa hàng, tôi muốn tạo mã giảm giá và ưu đãi để khuyến khích khách hàng thuê boardgame.
+
+14. Với tư cách chủ cửa hàng, tôi muốn đánh giá và xếp hạng boardgame để cung cấp thông tin cho khách hàng
+
+15. Với tư cách chủ cửa hàng, tôi muốn tạo và quản lý chương trình thành viên để khách hàng trung thành có được những ưu đãi đặc biệt.
