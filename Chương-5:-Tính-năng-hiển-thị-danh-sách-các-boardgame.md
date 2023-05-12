@@ -48,15 +48,16 @@ Khi khách hàng cảm thấy thích thích thú về boardgame. Khách hàng s�
 
 ***
 
-
-***
-1.3  Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
+# 1.2 Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
 ### Product Backlog: 
 1. Thiết kế thẻ sản phẩm
 
 ### Ý tưởng:
 Danh sách hiển thị boardgame được xếm theo hàng ngang, mỗi hàng có 4 boardgame. Từ danh sách hiển thị, người dùng có 2 lựa chọn xem nhanh(hiển thị cách thông tin chủ yếu của boardgame đó) và xem chi tiết(hiển thị toàn bộ thông tin boardgame) và gợi ý đến những sản phẩm khác.
 Danh sách hiển thị các thông tin cơ bản như: hình ảnh boardgame, tên boardgame, số lượt yêu thích, giá thuê, và click box Thuê ngay.
+
+### Hình ảnh mô tả ý tưởng:
+![](https://i.imgur.com/KjfJCEK.png)
 
 ### Bảng mô tả đối tượng trên màn hình:
 | STT | Tên | Chức năng | 
