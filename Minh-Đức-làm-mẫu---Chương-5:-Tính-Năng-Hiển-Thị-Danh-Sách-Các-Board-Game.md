@@ -29,6 +29,33 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 
 # SƠ ĐỒ LUỒNG DỮ LIỆU
 
+![3.1](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/3_1.png)
+
+* Các ký hiệu
+> D1: Khách hàng truy cập vào website và nhập thông tin để đăng nhập bao gồm: tên tài khoản/ Email và mật khẩu. <br>
+> D2: Hệ thống xác nhận tính hợp lệ của thông tin D1. <br>
+> D3: Sau khi truy cập website & đăng nhập sẽ chuyển hướng đến trang chủ để thực hiện chức năng hiển thị danh sách các boardgame.<br>
+> D4: Trang chủ của website được hiển thị. <br>
+> D5: Không có. <br>
+> D6: Hiển thị trang chủ cho khách hàng bao gồm: danh sách sản phẩm theo top New, Best Seller; Header: Trang chủ, Cửa hàng, Đặt thuê, Liên hệ và ảnh sồ sơ; Footer. <br>
+> D7: Không có. <br>
+> D8: Các thông tin boardgame bao gồm: Tên boardgame, ảnh, giá, mô tả, tuổi, số lượng người chơi, thời gian chơi. <br>
+> D9: Không có. <br>
+> D10: Đọc danh sách các boardgame. <br>
+> D11: D8. <br>
+> D12: Không có. <br>
+> D13: D8. <br>
+> D14: Không có. <br>
+
+![3.3](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/3.3.png)
+* Các ký hiệu <br>
+> D1: Không có. <br>
+> D2: Thông tin xem nhanh của boardgame; hình ảnh boardgame, tên boardgame, số lượt yêu thích, giá thuê. <br>
+> D3: Thông tin boardgame nổi bật được xử lý trong database. <br>
+> D4: Không có. <br>
+> D5: D2. <br>
+> D6: D2. <br>
+
 # THIẾT KẾ DỮ LIỆU
 
 # SƠ ĐỒ LOGIC
