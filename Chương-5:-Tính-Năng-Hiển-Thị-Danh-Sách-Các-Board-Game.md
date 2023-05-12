@@ -1,23 +1,24 @@
-# 1.Các User Stories mà tính năng này giải quyết
+# CÁC USER STORIES MÀ TÍNH NĂNG NÀY GIẢI QUYẾT 
 
-US_1: 
+`US_1` Với tư cách khách hàng, tôi muốn xem danh sách các boardgame hiện tại có sẵn mà không cần đến cửa hàng.
 
-US_2:
 
-# 2.Ý tưởng thực hiện
+`US_3` Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
 
-# 3.Mô tả chi tiết giao diện màn hình 
+# Ý TƯỞNG THỰC HIỆN
+
+# MÔ TẢ CHI TIẾT GIAO DIỆN MÀN HÌNH
 
 ## Wireframe
 
 ## Bảng các thành phần có trong màn hình 
 
-# 4.Sơ đồ luồng dữ liệu 
+# SƠ ĐỒ LUỒNG DỮ LIỆU
 
-# 5.Thiết kế dữ liệu
+# THIẾT KẾ DỮ LIỆU
 
-# 6.Sơ đồ logic 
+# SƠ ĐỒ LOGIC
 
-# 7.Mô tả từng bảng dữ liệu
+# MÔ TẢ TỪNG BẢNG DỮ LIỆU
 
  
