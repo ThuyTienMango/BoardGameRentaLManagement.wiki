@@ -20,7 +20,12 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 
 ## Wireframe
 
+
+
+[![Màn hình hiển thị board game](https://i.imgur.com/UGcxPIc.png)](https://www.figma.com/file/qakoaE0BhwulQrlpuBi7Wy/BoardGameWebsite?type=design&node-id=0%3A1&t=a9njspGtzbHjBDAZ-1)
 ## Bảng các thành phần có trong màn hình 
+
+ Chỗ này đang phân vân có cần thiết hay không. Tại cái ảnh figma ở trên mình có thể gắn link trực tiếp đến project figma luôn thì mình chỉ cấp quyền xem cho ngta thôi, sau đó mình prototype cho kĩ cái figma thì nó sẽ trực quan và dễ hiểu hơn là liệt kê thành bảng các thành phần. 
 
 # SƠ ĐỒ LUỒNG DỮ LIỆU
 
