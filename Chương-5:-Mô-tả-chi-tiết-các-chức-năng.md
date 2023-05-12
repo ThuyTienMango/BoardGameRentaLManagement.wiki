@@ -1,5 +1,5 @@
 # 1. TÍNH NĂNG HIỂN THỊ DANH SÁCH CÁC BOARDGAME
-## User stories:
+## User stories mà tính năng này giải quyết:
 ### * Khách hàng:
 1. Với tư cách khách hàng, tôi muốn xem danh sách các boardgame hiện tại có sẵn mà không cần đến cửa hàng.
 3. Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
