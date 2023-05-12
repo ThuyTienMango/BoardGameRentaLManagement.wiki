@@ -11,7 +11,7 @@ Website quản lý dịch vụ cho thuê Boardgame
 |--------------|-------|------|-------|-------|
 | 1 | Man Ngô Thủy Tiên | 21521526 | 21521526@gm.uit.edu.vn | [ThuyTienMango](https://github.com/ThuyTienMango) |
 | 2 | Hoàng Minh Đức | 21520193 |21520193@gm.uit.edu.vn | |
-| 3 | Nguyễn Thị Thùy Trang | 21521557 | 21521557@gm.uit.edu.vn |  |
+| 3 | Nguyễn Thị Thùy Trang | 21521557 | 21521557@gm.uit.edu.vn|[TrangNguyen0909](https://github.com/TrangNguyen0909)  |
 | 4 | Vũ Minh Hoàng | 21520244 | 21520244@gm.uit.edu.vn |  |
 
 # GIẢNG VIÊN HƯỚNG DẪN
