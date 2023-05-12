@@ -12,7 +12,7 @@ Website quản lý dịch vụ cho thuê Boardgame
 | 1 | Man Ngô Thủy Tiên | 21521526 | 21521526@gm.uit.edu.vn | [ThuyTienMango](https://github.com/ThuyTienMango) |
 | 2 | Hoàng Minh Đức | 21520193 |21520193@gm.uit.edu.vn | [minhducc03](https://github.com/minhducc03)|
 | 3 | Nguyễn Thị Thùy Trang | 21521557 | 21521557@gm.uit.edu.vn|[TrangNguyen0909](https://github.com/TrangNguyen0909)  |
-| 4 | Vũ Minh Hoàng | 21520244 | 21520244@gm.uit.edu.vn |  |
+| 4 | Vũ Minh Hoàng | 21520244 | 21520244@gm.uit.edu.vn |[vmhoang1703](https://github.com/vmhoang1703) |
 
 # GIẢNG VIÊN HƯỚNG DẪN
 Thầy Đinh Nguyễn Anh Dũng
@@ -27,7 +27,7 @@ Email: dungdna@uit.edu.vn
 # VỀ ĐỒ ÁN
 Đồ án được chia làm 2 phần: 
 1. Xây dựng website thương mại điện tử:
-<p>Công nghệ và framework sử dụng: HTML, CSS, MongoDB</p>
+<p>Công nghệ và framework sử dụng: HTML, CSS, NodeJS, Express.js, MongoDB</p>
 
 <p>Mục tiêu chính: Về cơ bản, website thương mại điện tử là nơi giúp khách hàng có thể xem các sản phẩm boardgame hiện đang có sẵn trong cửa hàng và chi tiết thông tin về các boardgame. Ngoài ra còn có thể thực hiện một số thao tác đơn giản như tìm kiếm boardgame, đặt cọc thuê boardgame, xem lại lịch sử thuê, tích lũy điểm thưởng và feedback boardgame đã sử dụng.</p>
 
