@@ -1,3 +1,4 @@
+![](https://www.uit.edu.vn/sites/vi/files/banner_uit.png)
 # ĐỒ ÁN MÔN HỌC NHẬP MÔN CÔNG NGHỆ PHẦN MỀM
 
 # TÊN ĐỀ TÀI
