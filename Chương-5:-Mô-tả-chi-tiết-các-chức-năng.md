@@ -2,9 +2,6 @@
 ## User stories:
 ### * Khách hàng:
 1. Với tư cách khách hàng, tôi muốn xem danh sách các boardgame hiện tại có sẵn mà không cần đến cửa hàng.
-
-2. Với tư cách khách hàng, tôi muốn có hồ sơ đăng nhập để lưu thông tin account cho thuê của mình.
-
 3. Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
 
 ### * Chủ cửa hàng:
@@ -37,6 +34,7 @@
 # 3. TÍNH NĂNG HỒ SƠ CÁ NHÂN VÀ KHÁCH HÀNG
 ## User stories:
 ### * Khách hàng:
+2. Với tư cách khách hàng, tôi muốn có hồ sơ đăng nhập để lưu thông tin account cho thuê của mình.
 8. Với tư cách khách hàng, tôi muốn xem được các boardgame đã thuê của mình.
 
 ***
