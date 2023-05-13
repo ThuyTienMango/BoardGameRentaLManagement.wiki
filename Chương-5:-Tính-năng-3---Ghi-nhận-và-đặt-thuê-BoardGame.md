@@ -78,5 +78,23 @@ Ngoài ra, ở màn hình Đặt thuê, trước khi khách hàng nhấn nút qu
 
 ***
 # `US_10` Với tư cách khách hàng, tôi muốn nhận được ưu đãi khi thuê board game .
+### Ý tưởng:
+Trong hồ sơ của người dùng, ngoài hiển thị thông tin cơ bản về tài khoản như: tên, email, số điện thoại, cccd, địa chỉ... Sẽ hiển thị lịch sử thuê và điểm tích lũy. Để nhận được ưu đãi người dùng cần đạt được số lượng boardgame thuê nhất định. Ngoài ra sẽ có các voucher để người dùng sử dụng khi thuê boardgame.
+
+### Hình ảnh mô tả ý tưởng:
+ ![](https://i.imgur.com/qyCqU1k.png)
+
+### Bảng mô tả đối tượng trên màn hình:
+| STT | Tên | Chức năng | 
+|--------------|-------|------|
+| 1 | Tài khoản của tôi | Chứa hồ sơ, lịch sử thuê, điểm tích lũy | 
+| 2 | Hồ sơ | Chứa thông tin cá nhân: tên, email, số điện thoại, cccd, địa chỉ | 
+| 3 | Lịch sử thuê | Chứa danh sách boardgame đã thuê | 
+| 4 | Điểm tích lũy | Điểm tích lũy từ các thanh toán trước | 
+| 5 | Thông báo | Để nhận thông báo boardgame mới, voucher... | 
+| 6 | Voucher | Áp dụng voucher để được giảm giá khi thuê boardgame | 
+
+### Sơ đồ luồng dữ liệu
+
 ***
 # `US_11` Với tư cách chủ cửa hàng, tôi muốn khách hàng chỉ có thể đặt chỗ trên web và phải đến cửa hàng để thanh toàn toàn bộ. 
