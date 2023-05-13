@@ -1,5 +1,4 @@
-# 1.1 Với tư cách khách hàng, tôi muốn xem danh sách các boardgame hiện tại có sẵn mà không cần đến cửa hàng.
-
+# `US_1` Với tư cách khách hàng, tôi muốn xem danh sách các boardgame hiện tại có sẵn mà không cần đến cửa hàng.
 ### Product Backlog: 
 
 1. Thiết kế thanh header cho website
@@ -48,7 +47,7 @@ Khi khách hàng cảm thấy thích thích thú về boardgame. Khách hàng s�
 
 ***
 
-# 1.2 Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
+# `US_3` Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
 ### Product Backlog: 
 1. Thiết kế thẻ sản phẩm
 
