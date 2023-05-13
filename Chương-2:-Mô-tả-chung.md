@@ -34,6 +34,7 @@
 `US_14` Với tư cách chủ cửa hàng, tôi muốn biết toàn bộ thông tin khách hàng để tiện cho việc chăm sóc và quản lý. 
 
 `US_15` Với tư cách chủ cửa hàng, tôi muốn có giao diện quản lý dễ sử dụng để tạo và quản lý danh sách boardgame.
+
 `US_16` Với tư cách chủ cửa hàng, tôi muốn thêm, chỉnh sửa và xóa boardgame khỏi danh sách để cập nhật thông tin sản phẩm.
 
 
