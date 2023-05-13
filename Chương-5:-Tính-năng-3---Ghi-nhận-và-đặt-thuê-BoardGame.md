@@ -1,3 +1,5 @@
+# Product Backlog:
+3. Ghi nhận và đặt thuê boardgame
 # `US_4`Với tư cách khách hàng, tôi muốn xem chi tiết thông tin sản phẩm khi nhấn vào sản phẩm đó.
 ### Ý tưởng:
 Sau khi người dùng click vào sản phẩm ở trang xem nhanh. Màn hình sẽ chuyển sang màn hình chi tiết sản phẩm. Tại đây người dùng sẽ được xem chi tiết toàn bộ sản phẩm. 
@@ -25,6 +27,9 @@ Vị trí thực hiện: màn hình Đặt thuê (đã đề cập ở Sprint 1 
 Màn hình sẽ hiển thị danh sách các sản phẩm đã được người dùng thêm vào giỏ hàng cùng với một số thông tin cơ bản như: sản phẩm, thời gian thuê, số lượng, giá thuê, thành tiền.
 Khi người dùng chọn vào một sản phẩm qua nút tick ở trước sản phẩm. Màn hình góc phải sẽ hiển thị tiền hàng, cùng với một số tính năng khác như: điểm tích lũy, phiếu giảm giá, và tổng tiền cần thanh toán.
 
+### Hình ảnh mô tả ý tưởng:
+![](https://i.imgur.com/6Zk99Pi.jpg)
+
 ### Bảng mô tả đối tượng trên màn hình:
 | STT | Tên | Chức năng | 
 |--------------|-------|------|
@@ -45,6 +50,31 @@ Khi người dùng chọn vào một sản phẩm qua nút tick ở trước s�
 
 ***
 # `US_9` Với tư cách khách hàng tôi muốn được xem những quy định cho thuê của cửa hàng.
+### Ý tưởng: 
+Màn hình trang chủ: Trong màn hình trang chủ ngoài hiển thị một số danh sách boardgame ưu tiên, mới nhất. Sẽ có phần nội dung nhỏ ở dưới gồm các bước để đặt thuê boardgame: Khám phá danh sách boardgame -> Xem thông tin chi tiết -> Hoàn tất các bước đặt cọc -> Đến cửa hàng nhận và thanh toán. Và trong mỗi mục sẽ có hướng dãn chi tiết để khách hàng có thể xem các quy định.
+
+Ngoài ra, ở màn hình Đặt thuê, trước khi khách hàng nhấn nút quyết định Đặt thuê, sẽ có box nhỏ chứa các điều khoản đặt thuê và khách hàng cần phải nhất nút Tôi đồng ý với các điều khoản thì mới được phép đặt thuê.
+
+### Hình ảnh mô tả ý tưởng:
+![](https://i.imgur.com/z51G6Bd.jpg)
+![](https://i.imgur.com/CCFrv4T.jpg)
+### Bảng mô tả đối tượng trên màn hình
+#### Màn hình trang chủ
+| STT | Tên | Chức năng | 
+|--------------|-------|------|
+| 1 |Bạn muốn thuê boardgame?  | Chuyển trang hướng dẫn thuê | 
+| 2 | Khám phá danh sách boargame | Để xem danh sách boardgame | 
+| 3 | Xem thông tin chi tiết | Để xem thông tin chi tiết | 
+| 4 | Hoàn tất các bước đặt thuê | Để xem các bước đặt thuê | 
+| 5 | Đến cửa hàng nhận và thanh toán | Để xem thủ tục nhận và thanh toán | 
+
+#### Màn hình đặt thuê
+| STT | Tên | Chức năng | 
+|--------------|-------|------|
+| 1 | Điều khoản thuê boardgame | Nội dung các điều khoản | 
+| 2 | Click box Tôi đồng ý với các điều khoản | Để xác nhận người dùng đã đồng ý trước khi thuê | 
+
+### Sơ đồ luồng dữ liệu: 
 
 ***
 # `US_10` Với tư cách khách hàng, tôi muốn nhận được ưu đãi khi thuê board game .
