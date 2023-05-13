@@ -8,5 +8,4 @@
 # SƠ ĐỒ LOGIC HOÀN CHỈNH
 
 
-
 # DANH SÁCH CÁC BẢNG DỮ LIỆU TRONG SƠ ĐỒ
