@@ -7,14 +7,16 @@
 ***
 
 # 2. TÍNH NĂNG LỌC VÀ TÌM KIẾM BOARDGAME
-## User stories:
+## User stories mà tính năng này giải quyết:
 ### * Khách hàng:
 `US_5` Với tư cách khách hàng, tôi muốn có thể sàn lọc danh sách boardgame theo các yêu cầu mà tôi mong muốn.
 
 `US_8` Với tư cách khách hàng, tôi muốn thấy những boardgame mới nhất được thêm vào danh sách để có những lựa chọn mới.
 
 ***
-#3. TÍNH NĂNG GHI NHẬN VÀ ĐẶT THUÊ BOARDGAME
+# 3. TÍNH NĂNG GHI NHẬN VÀ ĐẶT THUÊ BOARDGAME
+## User stories mà tính năng này giải quyết:
+### * Khách hàng:
 `US_4`Với tư cách khách hàng, tôi muốn xem chi tiết thông tin sản phẩm khi nhấn vào sản phẩm đó.
 
 `US_6` Với tư cách khách hàng, tôi muốn thấy chi phí số tiền cần thanh toán và yêu cầu xác nhận trước khi đơn hàng được xác nhận.
@@ -28,7 +30,8 @@
 ***
 
 # 4. TÍNH NĂNG HỒ SƠ CÁ NHÂN VÀ KHÁCH HÀNG
-## User stories:
+## User stories mà tính năng này giải quyết:
+### * Khách hàng:
 `US_2` Với tư cách khách hàng, tôi muốn có hồ sơ đăng nhập để lưu thông tin account của mình.
 
 `US_7` Với tư cách khách hàng, tôi muốn xem được các boardgame đã thuê của mình. 
