@@ -9,8 +9,7 @@
 
 `US_3` Với tư cách khách hàng, tôi muốn thấy một số thông tin nổi bật của sản phẩm trước khi bấm vào màn hình chi tiết sản phẩm.
 
-`US_4`Với tư cách khách hàng, tôi muốn xem chi tiết thông tin sản phẩm khi nhấn vào sản phẩm đó.
-
+`US_4` Với tư cách khách hàng, tôi muốn xem chi tiết thông tin sản phẩm khi nhấn vào sản phẩm đó.
 
 `US_5` Với tư cách khách hàng, tôi muốn có thể sàng lọc danh sách boardgame theo các yêu cầu mà tôi mong muốn.
 
@@ -22,9 +21,10 @@
 
 `US_9` Với tư cách khách hàng tôi muốn được xem những quy định cho thuê của cửa hàng.
 
-`US_10` Với tư cách khách hàng, tôi muốn nhận được ưu đãi khi thuê board game .
+`US_10` Với tư cách khách hàng, tôi muốn nhận được ưu đãi khi thuê boardgame.
 
 ##  Chủ cửa hàng:
+
 `US_11` Với tư cách chủ cửa hàng, tôi muốn khách hàng chỉ có thể đặt chỗ trên web và phải đến cửa hàng để thanh toàn toàn bộ. 
 
 `US_12` Với tư cách chủ cửa hàng, tôi cần khách hàng phải cung cấp các thông tin cá nhân chính xác khi thuê boardgame.
@@ -44,9 +44,7 @@
 
 `US_19` Với tư cách chủ cửa hàng, tôi muốn nhận thông báo về các đơn hàng đặt cọc thuê mới để có thể xử lý và chuẩn bị hàng.
 
-
 `US_20` Với tư cách chủ cửa hàng, tôi muốn tạo mã giảm giá và ưu đãi để khuyến khích khách hàng thuê boardgame.
-
 
 `US_21` Với tư cách chủ cửa hàng, tôi muốn tạo và quản lý chương trình thành viên để khách hàng trung thành có được những ưu đãi đặc biệt.
 
