@@ -30,9 +30,9 @@ Email: dungdna@uit.edu.vn
 
 <p> Mục tiêu chính:
 
-Về cơ bản, website thương mại điện tử là nơi giúp khách hàng có thể xem các sản phẩm boardgame hiện đang có sẵn trong cửa hàng và chi tiết thông tin về các boardgame. Ngoài ra còn có thể thực hiện một số thao tác đơn giản như tìm kiếm boardgame, đặt cọc thuê boardgame, xem lại lịch sử thuê, tích lũy điểm thưởng và feedback boardgame đã sử dụng.
+Về cơ bản, website thương mại điện tử là nơi giúp khách hàng có thể xem các sản phẩm boardgame hiện đang có sẵn trong cửa hàng và chi tiết thông tin về các boardgame. Ngoài ra còn có thể thực hiện một số thao tác đơn giản như tìm kiếm boardgame,lọc boardgame theo yêu cầu khách hàng, đặt hàng thuê boardgame, xem lại lịch sử thuê, tích lũy điểm thưởng và feedback boardgame đã sử dụng, hồ sơ tài khoản khách hàng.
 
-Về phía chủ doanh nghiệp, website tích hợp chức năng quản lý giúp chủ cửa hàng quản lý các hoạt động cho thuê của mình: quản lý thông tin boardgame, quản lý danh sách khách hàng, quản lý đơn hàng đang được thuê... Ngoài ra còn thực hiện một số chức năng phụ như: tính toán thu chi hằng tháng, quản lý hoạt động xuất nhập kho, báo cáo hoạt động kinh doanh,...</p>
+Về phía chủ doanh nghiệp, website tích hợp chức năng quản lý giúp chủ cửa hàng quản lý các hoạt động cho thuê của mình: quản lý thông tin boardgame (thêm, xóa, cập nhật thông tin boardgame), quản lý danh sách khách hàng, quản lý đơn hàng đang được thuê... Ngoài ra còn thực hiện một số chức năng phụ như: tính toán thu chi hằng tháng, quản lý hoạt động xuất nhập kho, báo cáo hoạt động kinh doanh,...</p>
 
 
 
