@@ -12,9 +12,9 @@
 `US_4`Với tư cách khách hàng, tôi muốn xem chi tiết thông tin sản phẩm khi nhấn vào sản phẩm đó.
 
 
-`US_5` Với tư cách khách hàng, tôi muốn có thể sàn lọc danh sách boardgame theo các yêu cầu mà tôi mong muốn.
+`US_5` Với tư cách khách hàng, tôi muốn có thể sàng lọc danh sách boardgame theo các yêu cầu mà tôi mong muốn.
 
-`US_6` Với tư cách khách hàng, tôi muốn thấy chi phí số tiền cần thanh toán và yêu cầu xác nhận trước khi đơn hàng được xác nhận. 
+`US_6` Với tư cách khách hàng, tôi muốn thấy tổng chi phí số tiền cần thanh toán và yêu cầu xác nhận trước khi đơn hàng được xác nhận. 
 
 `US_7` Với tư cách khách hàng, tôi muốn xem được các boardgame đã thuê của mình. 
 
