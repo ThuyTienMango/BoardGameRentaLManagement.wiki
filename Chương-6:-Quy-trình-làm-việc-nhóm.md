@@ -37,6 +37,6 @@
 | 3 | Thêm Lable " task " cho các issues dùng để đẩy source code  | Để phân biệt thành phần US, PB và các task lưu code khi hiển thị trên milestone view | Chang | 14/05/2023 |
 | 4 | Viết biên bản họp  | Viết lại các biên bản họp ( đã có ít nhất 2 buổi họp trước đó) và chịu trách nhiệm viết biên bản cho các cuộc họp sau này. Đẩy lên wiki cuối buổi họp  | Tiên | 13/05/2023 |
 | 5 | Update lại cái US cho chuẩn với wiki  | Sửa lại tên các US và thêm các US mới  | Đức |14/05/2023 |
-| 6 | Hoàn thiện Wiki   |  [Bảng phân công chi tiết](https://docs.google.com/spreadsheets/d/1vYct1j3kGkn6q0ipMI9lbif1XxgCUIBMHfynpO3ScAU/edit?usp=sharing)  |- | -|
+| 6 | Hoàn thiện Wiki   |  [Bảng phân công chi tiết](https://docs.google.com/spreadsheets/d/1EKeCGKENw9R8JFt9pDqgVmYod69Zc-F-7y5qIGFpwt0/edit?usp=sharing)  |- | -|
 ***
 # BẢNG PHÂN CÔNG CÔNG VIỆC
