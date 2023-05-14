@@ -29,7 +29,7 @@
 
 # 4. TÍNH NĂNG HỒ SƠ CÁ NHÂN VÀ KHÁCH HÀNG
 ## User stories:
-`US_2` Với tư cách khách hàng, tôi muốn có hồ sơ đăng nhập để lưu thông tin account cho thuê của mình.
+`US_2` Với tư cách khách hàng, tôi muốn có hồ sơ đăng nhập để lưu thông tin account của mình.
 
 `US_7` Với tư cách khách hàng, tôi muốn xem được các boardgame đã thuê của mình. 
 
@@ -59,6 +59,6 @@
 `US_20` Với tư cách chủ cửa hàng, tôi muốn tạo mã giảm giá và ưu đãi để khuyến khích khách hàng thuê boardgame.
 
 
-`US_21` Với tư cách chủ cửa hàng, tôi muốn tạo và quản lý chương trình thành viên để khách hàng trung thành có được những ưu đãi đặc biệt.
+`US_21` Với tư cách chủ cửa hàng, tôi muốn tạo và quản lý chương trình giành cho thành viên để khách hàng trung thành có được những ưu đãi đặc biệt.
 
 
