@@ -38,6 +38,6 @@ Về phía chủ doanh nghiệp, website tích hợp chức năng quản lý gi�
 
 
 # MỤC TIÊU WIKI
-Mục tiêu của wiki trên GitHub cho dự án quản lý cho thuê boardgame là cung cấp một nguồn thông tin toàn diện và dễ tiếp cận về tất cả các khía cạnh liên quan đến dự án. Thông qua wiki này, người dùng có thể hiểu rõ mục tiêu, chức năng và chi tiết triển khai của dự án.
+Mục tiêu của wiki trên GitHub giành cho dự án quản lý cho thuê boardgame là cung cấp một nguồn thông tin toàn diện và dễ tiếp cận về tất cả các khía cạnh liên quan đến dự án. Thông qua wiki này, người dùng có thể hiểu rõ mục tiêu, chức năng và chi tiết triển khai của dự án.
 
 Wiki cung cấp các hướng dẫn chi tiết, bài hướng dẫn và giải thích để hỗ trợ các thành viên dự án và người dùng trong việc tận dụng và sử dụng hệ thống quản lý cho thuê boardgame một cách hiệu quả. Nó nhằm giải quyết các thách thức, cập nhật quá trình làm việc và trình bày các quy trình làm việc được nhóm thực hiện.
