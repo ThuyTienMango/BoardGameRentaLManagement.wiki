@@ -24,19 +24,18 @@ Email: dungdna@uit.edu.vn
 <p>Với mô hình kinh doanh cho thuê boardgame, website thương mại điện tử sẽ giúp khách hàng có nhiều lựa chọn và tham khảo các mẫu boardgame một cách dễ dàng. Bên cạnh đó, app quản lý sẽ là một cánh tay đắc lực giúp cho doanh nghiệp có thể tiết kiệm chi phí vận hành, dễ dàng theo dõi lịch sử giao dịch và nâng cao chất lượng phục vụ khách hàng.</p>
 
 
-# VỀ ĐỒ ÁN
-Đồ án được chia làm 2 phần: 
-1. Xây dựng website thương mại điện tử:
-<p>Công nghệ và framework sử dụng: HTML, CSS, JavaScript, NodeJS, Express.js, MongoDB</p>
+# VỀ ĐỒ ÁN " Xây dựng website thương mại điện tử "
 
-<p>Mục tiêu chính: Về cơ bản, website thương mại điện tử là nơi giúp khách hàng có thể xem các sản phẩm boardgame hiện đang có sẵn trong cửa hàng và chi tiết thông tin về các boardgame. Ngoài ra còn có thể thực hiện một số thao tác đơn giản như tìm kiếm boardgame, đặt cọc thuê boardgame, xem lại lịch sử thuê, tích lũy điểm thưởng và feedback boardgame đã sử dụng.</p>
+<p> Công nghệ và framework sử dụng: HTML, CSS, JavaScript, NodeJS, Express.js, MongoDB</p>
+
+<p> Mục tiêu chính:
+
+Về cơ bản, website thương mại điện tử là nơi giúp khách hàng có thể xem các sản phẩm boardgame hiện đang có sẵn trong cửa hàng và chi tiết thông tin về các boardgame. Ngoài ra còn có thể thực hiện một số thao tác đơn giản như tìm kiếm boardgame, đặt cọc thuê boardgame, xem lại lịch sử thuê, tích lũy điểm thưởng và feedback boardgame đã sử dụng.
+
+Về phía chủ doanh nghiệp, website tích hợp chức năng quản lý giúp chủ cửa hàng quản lý các hoạt động cho thuê của mình: quản lý thông tin boardgame, quản lý danh sách khách hàng, quản lý đơn hàng đang được thuê... Ngoài ra còn thực hiện một số chức năng phụ như: tính toán thu chi hằng tháng, quản lý hoạt động xuất nhập kho, báo cáo hoạt động kinh doanh,...</p>
 
 
-2. Xây dựng app quản lý cho thuê boardgame:
 
-Công nghệ và framework sử dụng: Winform C#, MySQL
-
-Mục tiêu chính: App quản lý giúp chủ cửa hàng quản lý các hoạt động cho thuê của mình: quản lý thông tin boardgame, quản lý danh sách khách hàng, quản lý đơn hàng đang được thuê... Ngoài ra còn thực hiện một số chức năng phụ như: tính toán thu chi hằng tháng, quản lý hoạt động xuất nhập kho...
 
 # MỤC TIÊU WIKI
 Mục tiêu của wiki trên GitHub cho dự án quản lý cho thuê boardgame là cung cấp một nguồn thông tin toàn diện và dễ tiếp cận về tất cả các khía cạnh liên quan đến dự án. Thông qua wiki này, người dùng có thể hiểu rõ mục tiêu, chức năng và chi tiết triển khai của dự án.
