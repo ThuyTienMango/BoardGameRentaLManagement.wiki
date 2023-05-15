@@ -49,7 +49,7 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 > D15: Đọc thông tin các tài khoản trong database users. <br>
 > D16: Không có. <br>
 
-![3.3](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/3.3.png)
+![Hiển thị thẻ sản phẩm](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/3.2.drawio.png)
 * Các ký hiệu <br>
 > D1: Không có. <br>
 > D2: Thông tin xem nhanh của boardgame; hình ảnh boardgame, tên boardgame, số lượt yêu thích, giá thuê. <br>
