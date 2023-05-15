@@ -54,3 +54,23 @@ Thao tác: Khi người dùng click vào mới nhất, màn hình sẽ mở ra d
 
 ### Mô tả luồng dữ liệu
 
+***
+#`US_22`Với tư cách khách hàng, tôi muốn dễ dàng tìm kiếm boardgame mình mong muốn.
+### Product Backlog:
+1. Công cụ lọc và tìm kiếm boardgame
+
+### Ý tưởng:
+Để đáp ứng nhu cầu tìm kiếm của người dùng, ta cần có thanh công cụ tìm kiểm được hiển thị trên thanh navbar của màn hình. Người dùng có thể nhập vào tên bộ sưu tập, tên boardgame... và tìm kiếm boardgame mình mong muốn. Ngoài ra, người dùng còn có thể thấy lịch sử của một số tìm kiếm trước đó.
+
+### Hình ảnh mô tả ý tưởng:
+![](https://i.imgur.com/DM20A3G.jpg)
+
+### Bảng mô tả đối tượng trên màn hình:
+| STT | Tên | Chức năng | 
+|--------------|-------|------|
+| 1 | Thanh tìm kiếm | Tìm kiếm boardgame theo mong muốn | 
+| 2 | Lịch sử tìm kiếm gần đây | Xem lại từ danh sách tìm kiếm gần nhất | 
+
+### Sơ đồ luồng dữ liệu
+
+
