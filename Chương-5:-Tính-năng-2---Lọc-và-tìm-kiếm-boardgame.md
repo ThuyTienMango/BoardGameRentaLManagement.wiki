@@ -14,7 +14,6 @@ Người dùng mong muốn sàn lọc được loại boardgame vì vậy cần 
 + Budget: giá từ thấp đến cao, từ cao đến thấp.
 
 + Age: 8+, 12+, 18+...
-+ Độ yêu thích: nhiều tim đến ít tim
 
 ### Hình ảnh mô tả ý tưởng:
 ![](https://i.imgur.com/g2gCls7.jpg)
