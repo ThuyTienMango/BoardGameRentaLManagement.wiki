@@ -13,9 +13,14 @@ Với hình ảnh mở rộng, thông tin mô tả chi tiết bao gồm: nội d
 | 1 | Hình ảnh sản phẩm chi tiết | Hiển thị chi tiết các mặt cắt của sản phẩm | 
 | 2 | Tên sản phẩm | Hiển thị tên sản phẩm | 
 | 3 | Thông tin chi tiết sản phẩm | Chi tiết sản phẩm | 
-| 3 | Giá thuê  | Giá thuê sản phẩm | 
-| 3 | Đặt thuê | Nhấn vào để đặt thuê | 
-| 3 | Sản phẩm tương tự | Một số sản phẩm đề xuất | 
+| 4 | Giá thuê  | Giá thuê sản phẩm | 
+| 5 | Đặt thuê | Nhấn vào để đặt thuê | 
+| 6 | Sản phẩm tương tự | Một số sản phẩm đề xuất | 
+| 7 | Playing Time | Thời gian chơi: 15 minutes or less, 30 minutes or less, 40 minutes or less, 60 minutes or less...  |
+| 8 | Player Minimum | Số người chơi tối thiểu: 1 player, 2 players, 4 players... | 
+| 9 | Player Maximum | Số người chơi tối đa: 18 players, 15 players, 12 players...| 
+| 10 | Budget | Giá  | 
+| 11 | Suggest Age | Tuổi: 8+, 12+, 18+... | 
 
 ### Mô tả luồng dữ liệu:
 
