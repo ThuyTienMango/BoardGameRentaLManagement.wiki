@@ -29,7 +29,7 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 
 # SƠ ĐỒ LUỒNG DỮ LIỆU
 
-![3.1](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/3_1.png)
+![Sơ đồ luồng dữ liệu cho tính năng 1](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/3.1.drawio.png)
 
 * Các ký hiệu
 > D1: Khách hàng truy cập vào website và nhập thông tin để đăng nhập bao gồm: tên tài khoản/ Email và mật khẩu. <br>
@@ -46,6 +46,8 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 > D12: Không có. <br>
 > D13: D8. <br>
 > D14: Không có. <br>
+> D15: Đọc thông tin các tài khoản trong database users. <br>
+> D16: Không có. <br>
 
 ![3.3](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/3.3.png)
 * Các ký hiệu <br>
