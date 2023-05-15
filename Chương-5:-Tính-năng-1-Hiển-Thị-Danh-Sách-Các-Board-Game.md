@@ -64,8 +64,8 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 ![logicdulieutn1](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/logicdulieu.drawio.png)
 # MÔ TẢ TỪNG BẢNG DỮ LIỆU
 ## Xác định yêu cầu:
-Bảng Users: lưu trữ thông tin của các người dùng, bao gồm tên đăng nhập và mật khẩu.<br>
-Bảng Boardgames: lưu trữ thông tin của các trò chơi, bao gồm tên, hình ảnh, mô tả, giá, độ tuổi phù hợp, số lượng người chơi tối thiểu và tối đa.<br>
+Bảng Users: lưu trữ thông tin của các người dùng, bao gồm tên đăng nhập và mật khẩu, email, số điện thoại, địa chỉ.<br>
+Bảng Boardgames: lưu trữ thông tin của các trò chơi, bao gồm tên, hình ảnh, mô tả, giá, độ tuổi phù hợp, số lượng người chơi tối thiểu và tối đa, thời gian chơi.<br>
 ## Thiết kế khung sườn:
 ### Bảng Users:
 user_id (int): khóa chính (primary key) của bảng, duy nhất cho mỗi người dùng.<br>
