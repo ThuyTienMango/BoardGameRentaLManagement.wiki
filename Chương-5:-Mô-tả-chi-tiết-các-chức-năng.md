@@ -12,6 +12,7 @@
 `US_5` Với tư cách khách hàng, tôi muốn có thể sàn lọc danh sách boardgame theo các yêu cầu mà tôi mong muốn.
 
 `US_8` Với tư cách khách hàng, tôi muốn thấy những boardgame mới nhất được thêm vào danh sách để có những lựa chọn mới.
+`US_22` Với tư cách khách hàng, tôi muốn dễ dàng tìm kiếm boardgame mình mong muốn.
 
 ***
 # 3. TÍNH NĂNG GHI NHẬN VÀ ĐẶT THUÊ BOARDGAME
