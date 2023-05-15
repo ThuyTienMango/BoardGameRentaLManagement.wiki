@@ -24,8 +24,13 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 
 [![Màn hình hiển thị board game](https://i.imgur.com/UGcxPIc.png)](https://www.figma.com/file/qakoaE0BhwulQrlpuBi7Wy/BoardGameWebsite?type=design&node-id=0%3A1&t=a9njspGtzbHjBDAZ-1)
 ## Bảng các thành phần có trong màn hình 
-
- Chỗ này đang phân vân có cần thiết hay không. Tại cái ảnh figma ở trên mình có thể gắn link trực tiếp đến project figma luôn thì mình chỉ cấp quyền xem cho ngta thôi, sau đó mình prototype cho kĩ cái figma thì nó sẽ trực quan và dễ hiểu hơn là liệt kê thành bảng các thành phần. 
+| STT | Tên | Chức năng| 
+|--------------|-------|------|
+| 1 | Trang Chủ | Màn hình hiển thị các Boardgame Mới nhất, Best Seller | 
+| 2 | Cửa hàng | Khi nhấn vào cửa hàng, màn hình sẽ hiển thị danh sách hàng loạt boardgame| 
+| 3 | Đặt thuê | Khi nhấn vào đặt thuê, màn hình đăng nhập sẽ hiện ra và khách hàng cần đăng nhập để đặt thuê | 
+| 4 | Liên hệ | Khi nhấn vào liên hệ, thông tin về cửa hàng và người bán hàng sẽ hiện lên | 
+| 5 | Profile | Khi nhấn vào profile, khách hàng cần đăng nhập để hiện lên thông tin của chính mình | 
 
 # SƠ ĐỒ LUỒNG DỮ LIỆU
 
