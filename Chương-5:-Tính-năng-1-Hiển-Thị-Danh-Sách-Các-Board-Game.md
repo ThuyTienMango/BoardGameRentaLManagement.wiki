@@ -63,5 +63,27 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 # SƠ ĐỒ LOGIC
 
 # MÔ TẢ TỪNG BẢNG DỮ LIỆU
-
+## Xác định yêu cầu:
+Bảng Users: lưu trữ thông tin của các người dùng, bao gồm tên đăng nhập và mật khẩu.<br>
+Bảng Boardgames: lưu trữ thông tin của các trò chơi, bao gồm tên, hình ảnh, mô tả, giá, độ tuổi phù hợp, số lượng người chơi tối thiểu và tối đa.<br>
+## Thiết kế khung sườn:
+### Bảng Users:
+user_id (int): khóa chính (primary key) của bảng, duy nhất cho mỗi người dùng.<br>
+username (varchar): tên đăng nhập của người dùng.<br>
+password (varchar): mật khẩu của người dùng.<br>
+### Bảng Boardgames:
+boardgame_id (int): khóa chính (primary key) của bảng, duy nhất cho mỗi trò chơi.<br>
+name (varchar): tên của trò chơi.<br>
+image (varchar): đường dẫn URL tới hình ảnh của trò chơi.<br>
+description (text): mô tả về trò chơi.<br>
+price (decimal): giá của trò chơi.<br>
+ages (varchar): độ tuổi phù hợp cho trò chơi.<br>
+playerMin (int): số lượng người chơi tối thiểu của trò chơi.<br>
+playerMax (int): số lượng người chơi tối đa của trò chơi.<br>
+length (int): thời gian chơi của boardgame.<br>
+## Xác định quan hệ giữa các bảng:
+Mỗi người dùng (Users) có thể yêu thích nhiều trò chơi (Boardgames), và mỗi trò chơi cũng có thể được yêu thích bởi nhiều người dùng. Đây là một quan hệ nhiều-nhiều (many-to-many), cần tạo ra bảng thứ ba để lưu thông tin về quan hệ này. 
+### Bảng Favorites:
+user_id (int): khóa ngoại (foreign key) đến bảng Users, đại diện cho người dùng yêu thích trò chơi. <br>
+boardgame_id (int): khóa ngoại đến bảng Boardgames, đại diện cho trò chơi được yêu thích.
  
