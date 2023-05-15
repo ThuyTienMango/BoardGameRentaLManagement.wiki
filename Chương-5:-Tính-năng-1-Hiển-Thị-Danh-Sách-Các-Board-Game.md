@@ -22,7 +22,7 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 
 
 
-[![Màn hình hiển thị board game](https://i.imgur.com/UGcxPIc.png)](https://www.figma.com/file/qakoaE0BhwulQrlpuBi7Wy/BoardGameWebsite?type=design&node-id=0%3A1&t=a9njspGtzbHjBDAZ-1)
+![Màn hình hiển thị board game](https://i.imgur.com/UGcxPIc.png)
 ## Bảng các thành phần có trong màn hình 
 | STT | Tên | Chức năng| 
 |--------------|-------|------|
