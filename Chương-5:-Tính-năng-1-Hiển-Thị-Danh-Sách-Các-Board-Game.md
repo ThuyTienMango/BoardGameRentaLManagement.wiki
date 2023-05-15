@@ -59,9 +59,9 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 > D6: D2. <br>
 
 # THIẾT KẾ DỮ LIỆU
-
+![THIETKEDULIEUTN1](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/THIETKEDULIEUTN1.png)
 # SƠ ĐỒ LOGIC
-
+![logicdulieutn1](https://github.com/vmhoang1703/sodoluongdulieu-img/blob/main/logicdulieu.drawio.png)
 # MÔ TẢ TỪNG BẢNG DỮ LIỆU
 ## Xác định yêu cầu:
 Bảng Users: lưu trữ thông tin của các người dùng, bao gồm tên đăng nhập và mật khẩu.<br>
@@ -71,6 +71,9 @@ Bảng Boardgames: lưu trữ thông tin của các trò chơi, bao gồm tên, 
 user_id (int): khóa chính (primary key) của bảng, duy nhất cho mỗi người dùng.<br>
 username (varchar): tên đăng nhập của người dùng.<br>
 password (varchar): mật khẩu của người dùng.<br>
+email (varchar): email của người dùng đã đăng ký tài khoản.<br>
+phone_number (varchar): số điện thoại của người dùng.<br>
+address (varchar): địa chỉ của người dùng.<br>
 ### Bảng Boardgames:
 boardgame_id (int): khóa chính (primary key) của bảng, duy nhất cho mỗi trò chơi.<br>
 name (varchar): tên của trò chơi.<br>
