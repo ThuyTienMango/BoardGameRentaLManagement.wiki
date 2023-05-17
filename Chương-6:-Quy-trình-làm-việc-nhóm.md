@@ -4,6 +4,7 @@
 | 1 | Thay đổi danh mục wiki | 8/5/2023 | Wiki chưa đạt yêu cầu | Danh mục wiki cần thay đổi viết rõ chi tiết user stories hơn|
 | 2 | Thay đổi danh mục wiki | 11/5/2023 | Wiki rối vì quá nhiều mục nhỏ | Xóa và gộp các page milestone |
 | 3 | Xoá các issues  | 11/5/2023 | Tối ưu lại tên issues và chia nhỏ sprint 2 thành 2 sprint 2 và 3  | Thay đổi cách đặt tên issuses và xoá các task thừa do demo trước đó  |
+
 ***
 
 # BIÊN BẢN CUỘC HỌP
