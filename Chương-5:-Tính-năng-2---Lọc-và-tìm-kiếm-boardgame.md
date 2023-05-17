@@ -84,4 +84,26 @@ Thao tác: Khi người dùng click vào mới nhất, màn hình sẽ mở ra d
 >D9: Không có <br>
 >D10:Không có <br>
 >D11:Quá trình xử lý bộ lọc được diễn ra <br>
+## Thiết kế dữ liệu
+![TKDL1](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20223438.png)
+![TKDL2](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20225716.png)
+![TKDL2](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20230308.png)
+# SƠ ĐỒ LOGIC
+![logicdulieutn2](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20232328.png)
+# MÔ TẢ TỪNG BẢNG DỮ LIỆU
+## Xác định yêu cầu: <br>
+Bảng Boardgames: lưu trữ thông tin của các trò chơi, bao gồm tên, hình ảnh, mô tả, giá, độ tuổi phù hợp, số lượng người chơi tối thiểu và tối đa, thời gian chơi.<br>
+## Thiết kế khung sườn:
+### Bảng Boardgames:
+boardgame_id (int): khóa chính (primary key) của bảng, duy nhất cho mỗi trò chơi.<br>
+name (varchar): tên của trò chơi.<br>
+image (varchar): đường dẫn URL tới hình ảnh của trò chơi.<br>
+description (text): mô tả về trò chơi.<br>
+price (decimal): giá của trò chơi.<br>
+ages (varchar): độ tuổi phù hợp cho trò chơi.<br>
+playerMin (int): số lượng người chơi tối thiểu của trò chơi.<br>
+playerMax (int): số lượng người chơi tối đa của trò chơi.<br>
+length (int): thời gian chơi của boardgame.<br>
+## Xác định quan hệ giữa các bảng:
+Mỗi filter (bộ lọc) cho ra một bộ lọc danh sách boardgame (), và mỗi boardgame có thể được trùng bộ lọc filter. Đây là một quan hệ 1-n,
 
