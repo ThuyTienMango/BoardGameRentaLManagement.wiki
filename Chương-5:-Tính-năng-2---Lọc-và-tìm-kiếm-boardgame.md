@@ -72,5 +72,16 @@ Thao tác: Khi người dùng click vào mới nhất, màn hình sẽ mở ra d
 | 2 | Lịch sử tìm kiếm gần đây | Xem lại từ danh sách tìm kiếm gần nhất | 
 
 ### Sơ đồ luồng dữ liệu
-
+![Sơ đồ luồng dữ liệu 3.1](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20212741.png)
+>D1: Bộ lọc khách hàng muốn tìm kiếm. <br>
+>D2: Thông tin bộ lọc khách hàng muốn tìm kiếm. <br>
+>D3: Dữ liệu thông tin lọc được xử lý. <br>
+>D4: D2 <br>
+>D5: Không có <br>
+>D6: Thông tin kết quả bộ lọc khách hàng được hiển thị. <br>
+>D7: D6 <br>
+>D8: D6 <br>
+>D9: Không có <br>
+>D10:Không có <br>
+>D11:Quá trình xử lý bộ lọc được diễn ra <br>
 
