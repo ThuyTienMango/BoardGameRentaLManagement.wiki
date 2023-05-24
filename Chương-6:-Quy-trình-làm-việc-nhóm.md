@@ -63,10 +63,10 @@
 					
 2. Nhóm nhìn lại giao diện đã hoàn thiện tại 4 Sprint và tìm ra các điểm cần khắc phục ngay. 	
 
-"3. Phân công các thành viên chủ động tìm hiểu và học lập trình trong vòng 10 ngày ( deadline 31/5) :  Minh Đức + Thuỷ Tiên: Học ngôn ngữ Java Script, Node & ExpressJS để chuẩn bị kiến thức Dev cho task BE của Sprint-5. 
+3. Phân công các thành viên chủ động tìm hiểu và học lập trình trong vòng 10 ngày ( deadline 31/5) :  Minh Đức + Thuỷ Tiên: Học ngôn ngữ Java Script, Node & ExpressJS để chuẩn bị kiến thức Dev cho task BE của Sprint-5. 
  Lý do: nhóm nhận thấy việc làm FE không mất quá nhiều thời gian như các đầu việc BE, vì thế nhóm đã hoàn tất sơ bộ giao diện FE của 4 Sprint đầu và phân công người học các kiến thức về BE ( bởi vì 2 bạn này chưa biết dev BE). Sau khi học xong, nhóm sẽ có 2 phương hướng: 
-1. Tiếp tục để Trang + Hoàng làm BE Sprint - 5 . Tiên + Đức sẽ tối ưu và phát triển sâu hơn các giao diện web. 
-2. Hoàn thiện nhanh chóng FE của Sprint - 5. Và cả nhóm làm BE Sprint -5. "						
+*  Tiếp tục để Trang + Hoàng làm BE Sprint - 5 . Tiên + Đức sẽ tối ưu và phát triển sâu hơn các giao diện web. 
+*  Hoàn thiện nhanh chóng FE của Sprint - 5. Và cả nhóm làm BE Sprint -5. "						
 																	
 ***
 
