@@ -30,7 +30,7 @@
 | 2 | Set up issues projetc BE | Hoàng + Trang | 8/5/2023 | 3 x 4 |
 
 
-## Cuộc họp ngày 9/5/2023
+## Cuộc họp ngày 15/5/2023
 | STT | Công việc | Mô tả | Người thực hiện | Deadline |
 |--------------|-------|------|-------|-------|
 | 1 |Thiết kế  bố cục các đề mục Wiki  |Tạo trước các page, đề mục lớn, đề mục nhỏ để các thành viên vào edit nội dung. Tránh mỗi người làm một kiểu sẽ lộn xộn | Tiên | 13/05/2023 |
@@ -40,4 +40,23 @@
 | 5 | Update lại cái US cho chuẩn với wiki  | Sửa lại tên các US và thêm các US mới  | Đức |14/05/2023 |
 | 6 | Hoàn thiện Wiki   |  [Bảng phân công chi tiết](https://docs.google.com/spreadsheets/d/1EKeCGKENw9R8JFt9pDqgVmYod69Zc-F-7y5qIGFpwt0/edit?usp=sharing)  |- | -|
 ***
+## Cuộc họp ngày 24/05/2023
+| STT | Sprint | Tên công việc | Mô tả |Yêu cầu| Phân công| Deadline |
+|--------------|-------|------|-------|-------|------|-------|
+| 1 | Sprint 1 | Chỉnh ô chuyển trang sản phẩm | ![](https://i.imgur.com/WRy2p96.jpg) | khi người dùng ấn " số 2" thì ô màu đỏ chuyển qua số 2. Ý nghĩa cho người dùng biết đang ở trang nào.  |Hoàng | Cuối dự án| 
+| 2 | Sprint 1  | Đổi "Thuê Ngay" sang thẻ button | ![](https://i.imgur.com/jIG5Xl6.jpg) | Chuyển sang định dạng button để ghi nhận lại thông tin hành vi người dùng, dễ dàng cho việc thực hiện JS  |Đức | 26/5| 
+| 3 | Sprint 1  | Code lại thanh header-search  | ![](https://i.imgur.com/izfQatc.jpg) | Hiện tại thanh tìm kiếm đang không responsive với các phần tử còn lại trong trang web. Yêu cầu code lại hoặc fix responsive |Tiên | 30/5| 
+| 4 | Sprint 2  | Nút "Đặt thuê" chuyển sang thẻ button | ![](https://i.imgur.com/EnW5aPN.jpg) | Chuyển sang định dạng button để ghi nhận lại thông tin hành vi người dùng, dễ dàng cho việc thực hiện JS  |Đức | 26/5| 
+| 5 | Sprint 2 | Giới hạn việc input " Số lượng" | ![](https://i.imgur.com/elIMUIp.jpg) | Chỉ cho khách hàng nhập số lượng bắt đầu từ 1 |Đức | 26/5| 
+| 6 | Sprint 2 | Chuyển ảnh sản phẩm  |![](https://i.imgur.com/jkF0cOw.jpg)| Chuyển ảnh khi khách hàng ấn vào các mini img bên cạnh ảnh chính của sp |Đức | Cuối dự án| 
+| 7 | Sprint 2 | Fix " Thông tin sản phẩm"  | ![](https://i.imgur.com/Bu7pom6.jpg) | Cho thêm thanh cuộn vào phần " thông tin sản phẩm" để tránh trường hợp có những sản phẩm có phần mô tả quá dài. |Đức | 26/5| 
+| 8 | Sprint 3 | Đổi định dạng " Thời gian thuê"  | ![](https://i.imgur.com/VnVQWv7.jpg) | Chuyển nút " thời gian thuê" sang các option chọn (7,14,30,60) ngày |Đức | 26/5| 
+| 9 | Sprint 3 | Giới hạn việc input " Số lượng" | ![](https://i.imgur.com/elIMUIp.jpg) | Chỉ cho khách hàng nhập số lượng bắt đầu từ 1 |Đức | 26/5|  
+| 10 | Sprint 3 | Nghiên cứu giao diện kiểm tra lại đơn hàng  |  | Flow chính: Khách hàng chọn sp, thông tin khách hàng được đẩy từ database lên, KH ấn nút " Đặt thuê" -> Một giao diện hiển thị đầy đủ thông tin đơn hàng để khách hàng xác nhận lại 1 lần nữa.  |Đức | 26/5|  
+| 11 | Sprint 4| Đổi đinh dạng section " Hồ sơ của tôi"  | ![](https://i.imgur.com/uYkbi0N.jpg) | 2 x 4Chuyển sang định dạng nhập, để khách hàng nhập thông tin sau đó lưu vào Database |Đức | 26/5| 
+| 12 | Quan trọng |Hoàn thiện nội dung Data Base | | Cập nhập các thông tin sản phẩm cần thiết vào file Excel |Tiên | 31/5| 
+| 13 | Quan trọng | Hoàn thiện Task BE của Sprint - 4  |  | Thực hiện Sprint 4 trước để có logic đến thực hiện Sprint - 3  |Trang+Hoàng | 28/5| 
+
+***
+
 # BẢNG PHÂN CÔNG CÔNG VIỆC
