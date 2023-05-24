@@ -1,9 +1,10 @@
-# CÁC THAY ĐỔI
+# CÁC THAY ĐỔI 
 | STT | Tên | Ngày | Lý do sửa đổi | Miêu tả thay đổi
 |--------------|-------|------|-------| -------|
 | 1 | Thay đổi danh mục wiki | 8/5/2023 | Wiki chưa đạt yêu cầu | Danh mục wiki cần thay đổi viết rõ chi tiết user stories hơn|
 | 2 | Thay đổi danh mục wiki | 11/5/2023 | Wiki rối vì quá nhiều mục nhỏ | Xóa và gộp các page milestone |
 | 3 | Xoá các issues  | 11/5/2023 | Tối ưu lại tên issues và chia nhỏ sprint 2 thành 2 sprint 2 và 3  | Thay đổi cách đặt tên issuses và xoá các task thừa do demo trước đó  |
+
 
 ***
 
@@ -57,6 +58,16 @@
 | 12 | Quan trọng |Hoàn thiện nội dung Data Base | | Cập nhập các thông tin sản phẩm cần thiết vào file Excel |Tiên | 31/5| 
 | 13 | Quan trọng | Hoàn thiện Task BE của Sprint - 4  |  | Thực hiện Sprint 4 trước để có logic đến thực hiện Sprint - 3  |Trang+Hoàng | 28/5| 
 
+## NHẬN XÉT TIẾN ĐỘ CÔNG VIỆC CHO ĐẾN NGÀY 24/05
+1. Thuỳ Trang và Minh Hoàng demo các chức năng BE của Sprint 1 và Sprint 2. Nhìn chung đã hoàn hiện BE ở mức 80%, đang còn gặp phải các lỗi nhỏ và giới hạn về sản phẩm hiển thị do chưa hoàn tất các thông tin sản phẩm trong database. 	
+					
+2. Nhóm nhìn lại giao diện đã hoàn thiện tại 4 Sprint và tìm ra các điểm cần khắc phục ngay. 	
+
+"3. Phân công các thành viên chủ động tìm hiểu và học lập trình trong vòng 10 ngày ( deadline 31/5) :  Minh Đức + Thuỷ Tiên: Học ngôn ngữ Java Script, Node & ExpressJS để chuẩn bị kiến thức Dev cho task BE của Sprint-5. 
+ Lý do: nhóm nhận thấy việc làm FE không mất quá nhiều thời gian như các đầu việc BE, vì thế nhóm đã hoàn tất sơ bộ giao diện FE của 4 Sprint đầu và phân công người học các kiến thức về BE ( bởi vì 2 bạn này chưa biết dev BE). Sau khi học xong, nhóm sẽ có 2 phương hướng: 
+1. Tiếp tục để Trang + Hoàng làm BE Sprint - 5 . Tiên + Đức sẽ tối ưu và phát triển sâu hơn các giao diện web. 
+2. Hoàn thiện nhanh chóng FE của Sprint - 5. Và cả nhóm làm BE Sprint -5. "						
+																	
 ***
 
 # BẢNG PHÂN CÔNG CÔNG VIỆC
