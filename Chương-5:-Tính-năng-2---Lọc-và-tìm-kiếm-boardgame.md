@@ -105,5 +105,5 @@ playerMin (int): số lượng người chơi tối thiểu của trò chơi.<br
 playerMax (int): số lượng người chơi tối đa của trò chơi.<br>
 length (int): thời gian chơi của boardgame.<br>
 ## Xác định quan hệ giữa các bảng:
-Mỗi filter (bộ lọc) cho ra một bộ lọc danh sách boardgame (), và mỗi boardgame có thể được trùng bộ lọc filter. Đây là một quan hệ 1-n,
+Mỗi filter (bộ lọc) cho ra một bộ lọc danh sách boardgame (), và mỗi boardgame có thể được trùng bộ lọc filter. Đây là một quan hệ 1-n.
 
