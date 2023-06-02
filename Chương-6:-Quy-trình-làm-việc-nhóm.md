@@ -19,7 +19,7 @@
 |  | Task 2 |  |  | 
 | Hiển thị danh sách các boardgame | Figma | Minh Đức| 25/4 | 
 | Hiển thị danh sách các boardgame | Giao diện | Đức + Tiên | 1/5 | 
-| Hiển thị danh sách các boardgame | Dev font end | Đức + Tiên |15/5 | 
+| Hiển thị danh sách các boardgame | Dev front end | Đức + Tiên |15/5 | 
 | Hiển thị danh sách các boardgame | Dev back end | Trang + Hoàng | 20/5 | 
 |  |  |  |  | 
 
@@ -36,10 +36,11 @@
 |--------------|-------|------|-------|-------|
 | 1 |Thiết kế  bố cục các đề mục Wiki  |Tạo trước các page, đề mục lớn, đề mục nhỏ để các thành viên vào edit nội dung. Tránh mỗi người làm một kiểu sẽ lộn xộn | Tiên | 13/05/2023 |
 | 2 | Link các trang wiki với từng issue | Link trang wiki với issues tương ứng với mục đích trang wiki bổ trợ mô tả cho công việc đó, wiki trình bày các yêu cầu và các thức thực hiện công việc, người xem có thể nhìn task không hiểu nên sẽ nhấp vào link wiki được đính sẵn để tìm hiểu kĩ hơn.  | Đức | 14/05/2023 |
-| 3 | Thêm Lable " task " cho các issues dùng để đẩy source code  | Để phân biệt thành phần US, PB và các task lưu code khi hiển thị trên milestone view | Chang | 14/05/2023 |
-| 4 | Viết biên bản họp  | Viết lại các biên bản họp ( đã có ít nhất 2 buổi họp trước đó) và chịu trách nhiệm viết biên bản cho các cuộc họp sau này. Đẩy lên wiki cuối buổi họp  | Tiên | 13/05/2023 |
-| 5 | Update lại cái US cho chuẩn với wiki  | Sửa lại tên các US và thêm các US mới  | Đức |14/05/2023 |
-| 6 | Hoàn thiện Wiki   |  [Bảng phân công chi tiết](https://docs.google.com/spreadsheets/d/1EKeCGKENw9R8JFt9pDqgVmYod69Zc-F-7y5qIGFpwt0/edit?usp=sharing)  |- | -|
+| 3 | Thêm Lable " task " cho các issues dùng để đẩy source code  | Để phân biệt thành phần US, PB và các task lưu code khi hiển thị trên milestone view | Trang | 14/05/2023 |
+| 4 | Chỉnh sửa issues của Back End  | Nghiên cứu, phân chia công việc Back End một cách thuận lợi, rõ ràng, cụ thể | Hoàng | 14/05/2023 |
+| 5 | Viết biên bản họp  | Viết lại các biên bản họp ( đã có ít nhất 2 buổi họp trước đó) và chịu trách nhiệm viết biên bản cho các cuộc họp sau này. Đẩy lên wiki cuối buổi họp  | Tiên | 13/05/2023 |
+| 6 | Update lại cái US cho chuẩn với wiki  | Sửa lại tên các US và thêm các US mới  | Đức |14/05/2023 |
+| 7 | Hoàn thiện Wiki   |  [Bảng phân công chi tiết](https://docs.google.com/spreadsheets/d/1EKeCGKENw9R8JFt9pDqgVmYod69Zc-F-7y5qIGFpwt0/edit?usp=sharing)  |- | -|
 ***
 ## Cuộc họp ngày 24/05/2023
 | STT | Sprint | Tên công việc | Mô tả |Yêu cầu| Phân công| Deadline |
@@ -76,13 +77,16 @@
 | 2 | Update ảnh sản phẩm vào database | Tiên | 9h - 3/6 |
 | 3 | Css thêm mục lựa chọn đặt thuê | Đức | 4/6 |
 | 4 | Căn chỉnh lại thông tin KH khi đẩy từ DB lên - Sprint 4 | Đức | 4/6 |
+| 5 | Cập nhật lại dữ liệu từ database vào dự án, cập nhật lại các thay đổi từ FE | Trang | 9h - 3/6 |
+| 6 | Kiểm tra và cập nhật (nếu có) để hoàn thiện tốt nhất sprint 1 và 2 để báo cáo | Hoàng | 12h - 3/6 |
+
 
 ## Nhận xét tiến độ công việc cho đến ngày 2/6/2023
 Cập nhật tiến độ làm việc nhóm trong 2 tuần qua. 
 
-<b> Nhận xét </b>: Tất cả các thành viên nhìn chung vẫn hoàn thành đúng task đặt ra trước đó. Hoạt động của nhóm qua 2 tuần vừa rồi là rất ít vì lý do chạy đồ án các môn khá nhiều. 
+<b> Nhận xét </b>: Tất cả các thành viên nhìn chung vẫn hoàn thành đúng task đặt ra trước đó. Hoạt động của nhóm qua 2 tuần vừa rồi là không nhiều vì lý do chạy đồ án các môn khá nhiều. 
 
-<b> Tình trạng dự án </b>: Đã hoàn thiện được các tính năng chính của Sprint 1 và 2. Đang trong quá trình thực hiện BE của Sprint 3 - và 4. Đặt mục tiêu đến buổi học ngày 6/6 sẽ có sản phẩm BE của Sprint 4 trước. Vì nhóm nhận thấy Sprint - 3 còn nhiều lỗi FE và cần tìm hiểu thêm để thực hiện task BE 
+<b> Tình trạng dự án </b>: Đã hoàn thiện được các tính năng chính của Sprint 1 và 2. Đang trong quá trình thực hiện BE của Sprint 3 và 4. Đặt mục tiêu đến buổi học ngày 6/6 sẽ có sản phẩm BE của Sprint 4 trước. Vì nhóm nhận thấy Sprint - 3 còn nhiều lỗi FE và cần tìm hiểu thêm để thực hiện task BE 
 
 <!--EndFragment-->
 </body>
