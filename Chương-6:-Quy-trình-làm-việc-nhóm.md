@@ -69,5 +69,24 @@
 *  Hoàn thiện nhanh chóng FE của Sprint - 5. Và cả nhóm làm BE Sprint -5. "						
 																	
 ***
+## Cuộc họp ngày 2/6/2023
+| STT | Công việc | Phân công | Deadline |
+|--------------|-------|------|-------|
+| 1 | Hoàn thành css Filter của Sprint - 2  | Tiên | 9h - 3/6 |
+| 2 | Update ảnh sản phẩm vào database | Tiên | 9h - 3/6 |
+| 3 | Css thêm mục lựa chọn đặt thuê | Đức | 4/6 |
+| 4 | Căn chỉnh lại thông tin KH khi đẩy từ DB lên - Sprint 4 | Đức | 4/6 |
+
+## Nhận xét tiến độ công việc cho đến ngày 2/6/2023
+Cập nhật tiến độ làm việc nhóm trong 2 tuần qua. 
+
+<b> Nhận xét </b>: Tất cả các thành viên nhìn chung vẫn hoàn thành đúng task đặt ra trước đó. Hoạt động của nhóm qua 2 tuần vừa rồi là rất ít vì lý do chạy đồ án các môn khá nhiều. 
+
+<b> Tình trạng dự án </b>: Đã hoàn thiện được các tính năng chính của Sprint 1 và 2. Đang trong quá trình thực hiện BE của Sprint 3 - và 4. Đặt mục tiêu đến buổi học ngày 6/6 sẽ có sản phẩm BE của Sprint 4 trước. Vì nhóm nhận thấy Sprint - 3 còn nhiều lỗi FE và cần tìm hiểu thêm để thực hiện task BE 
+
+<!--EndFragment-->
+</body>
+</html>
+***
 
 # BẢNG PHÂN CÔNG CÔNG VIỆC
