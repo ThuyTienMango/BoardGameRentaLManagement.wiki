@@ -89,14 +89,14 @@ Thao tác: Khi người dùng click vào mới nhất, màn hình sẽ mở ra d
 ![TKDL2](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20225716.png)
 ![TKDL2](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20230308.png)
 # SƠ ĐỒ LOGIC
-![logicdulieutn2](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-05-17%20232328.png)
+![logicdulieutn2](https://github.com/TrangNguyen0909/practice/blob/main/Screenshot%202023-06-02%20194144.png)
 # MÔ TẢ TỪNG BẢNG DỮ LIỆU
 ## Xác định yêu cầu: <br>
 Bảng Boardgames: lưu trữ thông tin của các trò chơi, bao gồm tên, hình ảnh, mô tả, giá, độ tuổi phù hợp, số lượng người chơi tối thiểu và tối đa, thời gian chơi.<br>
 ## Thiết kế khung sườn:
 ### Bảng Boardgames:
 boardgame_id (int): khóa chính (primary key) của bảng, duy nhất cho mỗi trò chơi.<br>
-name (varchar): tên của trò chơi.<br>
+name (varchar): tên của trò chơi.<br>gi
 image (varchar): đường dẫn URL tới hình ảnh của trò chơi.<br>
 description (text): mô tả về trò chơi.<br>
 price (decimal): giá của trò chơi.<br>
