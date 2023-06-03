@@ -37,7 +37,7 @@
 | 1 |Thiết kế  bố cục các đề mục Wiki  |Tạo trước các page, đề mục lớn, đề mục nhỏ để các thành viên vào edit nội dung. Tránh mỗi người làm một kiểu sẽ lộn xộn | Tiên | 13/05/2023 |
 | 2 | Link các trang wiki với từng issue | Link trang wiki với issues tương ứng với mục đích trang wiki bổ trợ mô tả cho công việc đó, wiki trình bày các yêu cầu và các thức thực hiện công việc, người xem có thể nhìn task không hiểu nên sẽ nhấp vào link wiki được đính sẵn để tìm hiểu kĩ hơn.  | Đức | 14/05/2023 |
 | 3 | Thêm Lable " task " cho các issues dùng để đẩy source code  | Để phân biệt thành phần US, PB và các task lưu code khi hiển thị trên milestone view | Trang | 14/05/2023 |
-| 4 | Chỉnh sửa issues của Back End  | Nghiên cứu, phân chia công việc Back End một cách thuận lợi, rõ ràng, cụ thể | Hoàng | 14/05/2023 |
+| 4 | Chỉnh sửa issues của Back End  | Nghiên cứu, phân chia lại công việc Back End một cách thuận lợi, rõ ràng, cụ thể | Hoàng | 14/05/2023 |
 | 5 | Viết biên bản họp  | Viết lại các biên bản họp ( đã có ít nhất 2 buổi họp trước đó) và chịu trách nhiệm viết biên bản cho các cuộc họp sau này. Đẩy lên wiki cuối buổi họp  | Tiên | 13/05/2023 |
 | 6 | Update lại cái US cho chuẩn với wiki  | Sửa lại tên các US và thêm các US mới  | Đức |14/05/2023 |
 | 7 | Hoàn thiện Wiki   |  [Bảng phân công chi tiết](https://docs.google.com/spreadsheets/d/1EKeCGKENw9R8JFt9pDqgVmYod69Zc-F-7y5qIGFpwt0/edit?usp=sharing)  |- | -|
@@ -57,10 +57,13 @@
 | 10 | Sprint 3 | Nghiên cứu giao diện kiểm tra lại đơn hàng  |  | Flow chính: Khách hàng chọn sp, thông tin khách hàng được đẩy từ database lên, KH ấn nút " Đặt thuê" -> Một giao diện hiển thị đầy đủ thông tin đơn hàng để khách hàng xác nhận lại 1 lần nữa.  |Đức | 26/5|  
 | 11 | Sprint 4| Đổi đinh dạng section " Hồ sơ của tôi"  | ![](https://i.imgur.com/uYkbi0N.jpg) | 2 x 4Chuyển sang định dạng nhập, để khách hàng nhập thông tin sau đó lưu vào Database |Đức | 26/5| 
 | 12 | Quan trọng |Hoàn thiện nội dung Data Base | | Cập nhập các thông tin sản phẩm cần thiết vào file Excel |Tiên | 31/5| 
-| 13 | Quan trọng | Hoàn thiện Task BE của Sprint - 4  |  | Thực hiện Sprint 4 trước để có logic đến thực hiện Sprint - 3  |Trang+Hoàng | 28/5| 
+| 13 | Sprint 1 + 2 (Quan trọng) | Update các chỉnh sửa của FE |  | Chỉnh sửa lại sự thay đổi của giao diện | Trang | 28/5| 
+| 13 | Sprint 3 + 4 (Quan trọng)| Update các chỉnh sửa của FE |  | Chỉnh sửa lại sự thay đổi của giao diện | Hoàng | 28/5|
+| 13 | Sprint 1 + 2 (Quan trọng)| Hoàn thiện Sprint 1 + 2 |  | Hoàn thiện 100% các xử lý của BE sprint 1 và sprint 2 | Trang + Hoàng | 31/5 |  
+| 15 | Quan trọng | Hoàn thiện Task BE của Sprint - 4  |  | Thực hiện Sprint 4 trước để có logic đến thực hiện Sprint - 3  | Trang + Hoàng | 31/5 | 
 
 ## NHẬN XÉT TIẾN ĐỘ CÔNG VIỆC CHO ĐẾN NGÀY 24/05
-1. Thuỳ Trang và Minh Hoàng demo các chức năng BE của Sprint 1 và Sprint 2. Nhìn chung đã hoàn hiện BE ở mức 80%, đang còn gặp phải các lỗi nhỏ và giới hạn về sản phẩm hiển thị do chưa hoàn tất các thông tin sản phẩm trong database. 	
+1. Thuỳ Trang và Minh Hoàng demo các chức năng BE của Sprint 1 và Sprint 2. Nhìn chung đã hoàn hiện BE ở mức 80%, đang còn gặp phải các lỗi nhỏ và sẽ cập nhật thêm các thông tin sản phẩm cần thiết trong database. Cơ bản là đã hoàn thành các chức năng cần thiết cho sprint 1 và 2.	
 					
 2. Nhóm nhìn lại giao diện đã hoàn thiện tại 4 Sprint và tìm ra các điểm cần khắc phục ngay. 	
 
