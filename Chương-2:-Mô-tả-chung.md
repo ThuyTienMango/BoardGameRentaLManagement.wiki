@@ -44,9 +44,9 @@
 
 `US_19` Với tư cách chủ cửa hàng, tôi muốn nhận thông báo về các đơn hàng đặt cọc thuê mới để có thể xử lý và chuẩn bị hàng.
 
-`US_20` Với tư cách chủ cửa hàng, tôi muốn tạo mã giảm giá và ưu đãi để khuyến khích khách hàng thuê boardgame.
+`US_20` Với tư cách chủ cửa hàng, tôi muốn thấy danh sách lịch sử sản phẩm mà khách hàng đã thuê.
 
-`US_21` Với tư cách chủ cửa hàng, tôi muốn tạo và quản lý chương trình thành viên để khách hàng trung thành có được những ưu đãi đặc biệt.
+`US_21` Với tư cách chủ cửa hàng, tôi muốn thấy danh sách các sản phẩm mà 1 khách hàng chi tiết đang thuê .
 
 ***
 
