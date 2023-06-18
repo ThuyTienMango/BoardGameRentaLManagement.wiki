@@ -22,7 +22,8 @@ Tính năng "Hiển thị danh sách các board game" nhằm giúp người dùn
 
 
 
-![Màn hình hiển thị board game](https://i.imgur.com/UGcxPIc.png)
+![Màn hình hiển thị board game](https://github.com/ThuyTienMango/ThuyTienMango/blob/main/dssp.png)
+
 ## Bảng các thành phần có trong màn hình 
 | STT | Tên | Chức năng| 
 |--------------|-------|------|
