@@ -91,10 +91,8 @@ Cập nhật tiến độ làm việc nhóm trong 2 tuần qua.
 
 <b> Tình trạng dự án </b>: Đã hoàn thiện được các tính năng chính của Sprint 1 và 2. Đang trong quá trình thực hiện BE của Sprint 3 và 4. Đặt mục tiêu đến buổi học ngày 6/6 sẽ có sản phẩm BE của Sprint 4 trước. Vì nhóm nhận thấy Sprint - 3 còn nhiều lỗi FE và cần tìm hiểu thêm để thực hiện task BE 
 
-<!--EndFragment-->
-</body>
-</html>
 ***
+
 ## CUỘC HỌP NGÀY 19/6/2023
 | STT | Công việc | Phân công | Deadline |
 |--------------|-------|------|-------|
@@ -108,3 +106,23 @@ Cập nhật tiến độ làm việc nhóm trong 2 tuần qua.
 |8|Xử lý data sau khi khách hàng đặt thuê: Lưu đơn hàng vào db oder theo id của khách hàng|Hoàng|21/6|
 |9|Css nút " đăng xuất" tại trang hồ sơ cá nhân khách hàng |Tiên|20/6|
 |10|Xử lý việc đăng xuất của khách hàng |Trang|20/6| 
+
+## **Tiến độ làm việc của nhóm:**
+ Đánh giá chung đã hoàn thành đúng mục tiêu và kì hạn đặt ra. Còn phát sinh một vài lỗi nhỏ và thiếu sót trong giao diện website đặt thuê boardgame.
+
+## **Công việc hoàn thành:** 
+- Giao diện cho website quản lý doanh nghiệp đáp ứng 2 chức năng quản lý sản phẩm và quản lý đơn hàng.
+- Backend của 4 sprint đầu cho chức năng của website đặt thuê boardgame.
+
+## **Mục tiêu ngắn sắp tới:**
+ Hoàn thành các công việc đã chỉ ra trong cuộc họp trước ngày 22/6. Mong muốn lên lớp và báo cáo, trao đổi với giảng viên vào ngày 22/6.			
+				
+				
+				
+				
+				
+				
+<!--EndFragment-->
+</body>
+</html>
+***
