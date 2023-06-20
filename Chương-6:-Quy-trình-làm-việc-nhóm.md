@@ -95,5 +95,16 @@ Cập nhật tiến độ làm việc nhóm trong 2 tuần qua.
 </body>
 </html>
 ***
-
-# BẢNG PHÂN CÔNG CÔNG VIỆC
+## CUỘC HỌP NGÀY 19/6/2023
+| STT | Công việc | Phân công | Deadline |
+|--------------|-------|------|-------|
+|1|FE - css hiệu ứng đổi con trỏ chuột khi di vào ảnh nhỏ của sp |Đức|20/6|
+|2|Update code css filter tại trang store|Trang|20/6|
+|3|Thêm trang chủ mô hình|Đức|20/6|
+|4|Sửa text " Đặt thuê " -> " Lịch sử thuê" tại header tất cả các trang|Hoàng|20/6|
+|5|BE - Hoàn thiện chức năng hiển thị lịch sử thuê|Hoàng|21/6|
+|6|Update thông tin sản phẩm đầy đủ tại database|Tiên|20/6|
+|7|BE- chức năng hiển thị thông báo khi người dùng xác nhận đặt thuê: " Đặt thuê thành công ! xem chi tiết tại lịch sử thuê" |Trang|21/6|
+|8|Xử lý data sau khi khách hàng đặt thuê: Lưu đơn hàng vào db oder theo id của khách hàng|Hoàng|21/6|
+|9|Css nút " đăng xuất" tại trang hồ sơ cá nhân khách hàng |Tiên|20/6|
+|10|Xử lý việc đăng xuất của khách hàng |Trang|20/6| 
