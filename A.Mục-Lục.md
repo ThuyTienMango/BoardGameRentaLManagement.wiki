@@ -18,4 +18,18 @@
 
 [4. Xem chi tiết board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F4.-Xem-chi-ti%E1%BA%BFt-board-game)
 
+[5. Tìm kiếm board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F5.-T%C3%ACm-ki%E1%BA%BFm-board-game)
+
+[6. Đặt thuê board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F6.-%C4%90%E1%BA%B7t-thu%C3%AA-board-game)
+
+[7. Quản lý hồ sơ cá nhân](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F7.-Qu%E1%BA%A3n-l%C3%BD-h%E1%BB%93-s%C6%A1-c%C3%A1-nh%C3%A2n)
+
+[8. Xem lịch sử thuê board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F8.-Xem-l%E1%BB%8Bch-s%E1%BB%AD-thu%C3%AA-board-game)
+
+## [G. Website quản lý doanh nghiệp](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G.-Website-qu%E1%BA%A3n-l%C3%BD-doanh-nghi%E1%BB%87p)
+
+[1. Quản lý sản phẩm](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G1.-Qu%E1%BA%A3n-l%C3%BD-s%E1%BA%A3n-ph%E1%BA%A9m)
+
+
+
 
