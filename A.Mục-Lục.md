@@ -10,4 +10,12 @@
 
 ## [F. Website đặt thuê board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F.-Website-%C4%91%E1%BA%B7t-thu%C3%AA-board-game)
 
-### [F. Website đặt thuê board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F.-Website-%C4%91%E1%BA%B7t-thu%C3%AA-board-game)
+[1. Chức năng Đăng ký](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F1.-Ch%E1%BB%A9c-n%C4%83ng-%C4%90%C4%83ng-k%C3%BD)
+
+[2. Chức năng Đăng nhập](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F2.-Ch%E1%BB%A9c-n%C4%83ng-%C4%90%C4%83ng-nh%E1%BA%ADp)
+
+[3. Hiển Thị Danh Sách Các Board Game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F3.-Hi%E1%BB%83n-Th%E1%BB%8B-Danh-S%C3%A1ch-C%C3%A1c-Board-Game)
+
+[4. Xem chi tiết board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F4.-Xem-chi-ti%E1%BA%BFt-board-game)
+
+
