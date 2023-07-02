@@ -1,4 +1,4 @@
-# MÔ TẢ HỆ THỐNG
+# Use Case Diagram
 ![mô tả hệ thống](https://i.imgur.com/orXyMct.png)
 ***
 # MÔ TẢ LIÊN KẾT CÁC MÀN HÌNH TRANG WEB BÁN HÀNG
