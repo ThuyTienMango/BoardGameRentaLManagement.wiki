@@ -8,7 +8,6 @@
 ***
 
 
-# SƠ ĐỒ LOGIC HOÀN CHỈNH
+# Class Diagram
 ***
 
-# DANH SÁCH CÁC BẢNG DỮ LIỆU TRONG SƠ ĐỒ
