@@ -116,10 +116,17 @@ Cập nhật tiến độ làm việc nhóm trong 2 tuần qua.
 
 ## **Mục tiêu ngắn sắp tới:**
  Hoàn thành các công việc đã chỉ ra trong cuộc họp trước ngày 22/6. Mong muốn lên lớp và báo cáo, trao đổi với giảng viên vào ngày 22/6.			
-				
-				
-				
-				
+
+***
+## CUỘC HỌP NGÀY 3/7/2023
+| STT | Công việc | Phân công | Deadline | Giao diện |
+|--------------|-------|------|-------|-----|			
+| 1 |Xóa lượt yêu thích <br> Nhấn vào Thuê ngay phải chuyển trang | Đức | 7/7 | Giao diện cửa hàng - Usecase F3 Hiển thị danh sách boardgame|			
+| 2 |Chưa tìm kiếm được, chưa lọc được |Hoàng |10/7 | Giao diện cửa hàng - Usecase F5 Tìm kiếm boardgame|				
+| 3 |Xóa tên chỗ góc trái cửa hàng::azul mini  <br> Dữ liệu số lượng sản phẩm còn lại ở đâu? <br> Giá của các sản phẩm ở dưới phần sản phẩm tương tự chưa được thay đổi| Tiên | 7/7 |Giao diện chi tiết sản phẩm - Usecase F4 |				
+| 4 |Không đổi được thời gian thuê/ số lượng logic tính tiền. <br> Chỉnh sửa logic tính tiền <br> Không đổi được thông tin khách hàng - nếu khách hàng muốn đặt cho 1 người khác thì sao? | Trang | 7/7 | Giao diện đặt thuê - Usecase F6 |
+| 5 | Không đổi được thông tin đã điền| Trang |7/7 |Giao diện hồ sơ cá nhân - Usecase F7 |
+| 6 | Chưa cập nhật trạng thái đơn hàng | Hoàng | 7/7 |Giao diện lịch sử thuê - Usecase F7 |
 				
 				
 <!--EndFragment-->
