@@ -128,6 +128,14 @@ Cập nhật tiến độ làm việc nhóm trong 2 tuần qua.
 | 5 | Không đổi được thông tin đã điền| Trang |7/7 |Giao diện hồ sơ cá nhân - Usecase F7 |
 | 6 | Chưa cập nhật trạng thái đơn hàng | Hoàng | 7/7 |Giao diện lịch sử thuê - Usecase F7 |
 				
+## NỘI DUNG CUỘC HỌP
+- Check lại công việc cho đến thời điểm hiện tại
+- Đánh giá tổng quan đồ án hoàn thiện: 65%
+   *  Wiki: 80%
+   *  Code: 60%
+- Cần hoàn thiện và phát triển quản lý khách hàng
+Quyết định sẽ báo cáo vào ngày 22/07/2023 để đạt được sản phẩm đồ án tốt nhất
+***
 				
 <!--EndFragment-->
 </body>
