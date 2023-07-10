@@ -10,7 +10,7 @@
 # 2. Thiết kế cơ sở dữ liệu
 ## 2.1. Bảng boardgames
 | STT | Tên thuộc tính | Diễn giải | Kiểu dữ liệu | Ràng buộc
-|--------------|-------|---|---------|---------
+|--------------|-------|---|---------|-------------
 | 1 | boargame_id | Mã của boardgame | Chuỗi | Khóa chính
 | 2 | name | Tên của boardgame | Chuỗi |
 | 3 | price| Giá cho thuê boardgame 7 ngày | Số
@@ -23,7 +23,7 @@
 | 10 | updatedAt| Thời gian gần nhất chủ cửa hàng cập nhật thông tin boardgame | Datetime
 ## 2.2. Bảng users
 | STT | Tên thuộc tính | Diễn giải | Kiểu dữ liệu | Ràng buộc
-|--------------|-------|---|---------|---------
+|--------------|-------|---|---------|------------
 | 1 | user_id | Mã của boardgame | Chuỗi | Khóa chính
 | 2 | name | Họ và tên của khách hàng | Chuỗi 
 | 3 | username | Tên đăng nhập tài khoản | chuỗi 
@@ -38,7 +38,7 @@
 | 12 | updatedAt| Thời gian cập nhật thông tin tài khoản | Datetime
 ## 2.3. Bảng orders
 | STT | Tên thuộc tính | Diễn giải | Kiểu dữ liệu | Ràng buộc
-|--------------|-------|---|---------|---------
+|--------------|-------|---|---------|------------
 | 1 | order_id | Mã đơn hàng| Chuỗi | Khóa chính
 | 2 | customerId | Mã khách hàng thực hiện đơn hàng đó | Chuỗi | Khóa ngoại
 | 3 | productId | Mã boardgame mà khách hàng đó mua | chuỗi | Khóa ngoại
