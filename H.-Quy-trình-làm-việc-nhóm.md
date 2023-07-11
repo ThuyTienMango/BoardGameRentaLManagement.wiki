@@ -136,6 +136,28 @@ Cập nhật tiến độ làm việc nhóm trong 2 tuần qua.
 - Cần hoàn thiện và phát triển quản lý khách hàng
 Quyết định sẽ báo cáo vào ngày 22/07/2023 để đạt được sản phẩm đồ án tốt nhất
 ***
+# CUỘC HỌP NGÀY 10/7/2023
+![](https://i.imgur.com/NaOab90.png)
+![](https://i.imgur.com/4zwrWab.png)
+![](https://i.imgur.com/Tsis5q8.png)
+
+# Nội dung cuộc họp
+**Demo website quản lý doanh nghiệp đã hoàn thành:**
+- Tính năng quản lý danh sách các sản phẩm
+- Tính năng thêm sản phẩm mới 
+- Tính năng cập nhật thông tin sản phẩm 
+- Tính năng quản lý danh sách đơn hàng 
+- Tính năng cập nhật tình trạng đơn hàng
+- Tính năng xem thông tin chi tiết đơn hàng
+
+**Mục tiêu sắp tới:**
+- Thêm tính năng lọc và sắp xếp danh sách sản phẩm theo các thuộc tính khác nhau 
+- Nâng cấp tính năng thêm sản phẩm cho phép thêm nhiều ảnh sản phẩm 1 lúc 
+- Phát triển giao diện quản lý khách hàng đáp ứng 2 tính năng quản lý danh sách khách hàng và thông tin chi tiết của khách hàng"			
+			
+	
+***
+
 				
 <!--EndFragment-->
 </body>
