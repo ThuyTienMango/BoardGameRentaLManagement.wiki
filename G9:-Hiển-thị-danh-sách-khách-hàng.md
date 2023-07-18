@@ -15,5 +15,22 @@ Quản lý danh sách các khách hàng khi đăng ký tài khoản
 | 7 | Luồng sự kiện phụ| **A1 - Xem chi tiết khách hàng:** nhân viên muốn xem chi tiết khách hàng <br> 1. Nhân viên chọn icon ""mắt"" <br> 2. Nhấp vào icon  <br> 3. Hệ thống chuyển sang giao diện chi tiết khách hàng|
 ### Sequence Diagram
 ![ee](https://imgur.com/YUewoob.png)
+Mô tả chi tiết: <br>
+Admin truy cập vào trang web quản lý doanh nghiệp bằng cách đăng nhập bằng quyền admin.<br>
+Admin truy cập danh mục "khách hàng"
+Trình duyệt web gửi yêu cầu hiển thị danh sách khách hàng đến máy chủ.<br>
+Máy chủ nhận yêu cầu từ trình duyệt web.<br>
+Máy chủ truy xuất dữ liệu danh sách khách hàng từ cơ sở dữ liệu.<br>
+Máy chủ xử lý dữ liệu và tạo ra một trang web động chứa danh sách khách hàng.<br>
+Máy chủ gửi trang web với danh sách khách hàng cho trình duyệt web.<br>
+Trình duyệt web nhận trang web và hiển thị danh sách khách hàng cho admin.<br>
+Admin có thể xem các thông tin hiển thị danh sách khách hàng
+(
++ ID
++ Tên khách hàng
++ Ngày tham gia
++ Số điện thoại
++ Email).<br>
+
 ### Activity Diagram
 ![gg](https://imgur.com/tc3rjdR.png)
