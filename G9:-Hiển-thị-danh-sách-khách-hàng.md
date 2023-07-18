@@ -13,3 +13,7 @@ Quản lý danh sách các khách hàng khi đăng ký tài khoản
 | 5 | Hậu điều kiện| Doanh nghiệp xem được danh sách khách hàng trong hệ thống. |
 | 6 | Luồng sự kiện chính| Nhân viên đăng nhập với tài khoản admin  <br> Nhân viên vào khách hàng  <br> 1. Nhân viên muốn xem danh sách khách hàng <br> 2. Nhân viên có thể xem chi tiết khách hàng  <br> 3. Thông tin danh sách khách hàng bao gồm: <br> + ID <br> + Tên khách hàng <br> + Ngày tham gia <br> + Số điện thoại <br> + Email <br> 4. Nhân viên xem thông tin chi tiết khách hàng bằng cách nhấn vào icon ""Mắt"" <br> 5. Kết thúc use case|
 | 7 | Luồng sự kiện phụ| **A1 - Xem chi tiết khách hàng:** nhân viên muốn xem chi tiết khách hàng <br> 1. Nhân viên chọn icon ""mắt"" <br> 2. Nhấp vào icon  <br> 3. Hệ thống chuyển sang giao diện chi tiết khách hàng|
+### Sequence Diagram
+![ee](https://imgur.com/YUewoob.png)
+### Activity Diagram
+![gg](https://imgur.com/tc3rjdR.png)
