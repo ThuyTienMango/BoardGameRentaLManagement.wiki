@@ -1,6 +1,6 @@
 # Tên usecase: Quản lý khách hàng
 
-### Mô tả: 
+### Mô tả 
 Quản lý danh sách các khách hàng khi đăng ký tài khoản 
 - Hiển thị danh sách khách hàng gồm: ID, Tên khách hàng, Ngày tham gia, Số điện thoại, Email.
 
