@@ -21,7 +21,7 @@
 
 `US_9` Với tư cách khách hàng tôi muốn được xem những quy định cho thuê của cửa hàng.
 
-`US_10` Với tư cách khách hàng, tôi muốn nhận được ưu đãi khi thuê boardgame.
+`US_10` Với tư cách khách hàng, tôi muốn tìm kiếm boardgame mình mong muốn.
 
 ##  Chủ cửa hàng:
 
