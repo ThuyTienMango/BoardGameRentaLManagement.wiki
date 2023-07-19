@@ -40,13 +40,21 @@
 
 `US_17` Với tư cách chủ cửa hàng, tôi muốn xem danh sách đơn hàng thuê boardgame để quản lý quá trình thuê và trả hàng.
 
-`US_18`Với tư cách chủ cửa hàng, tôi muốn tạo báo cáo về doanh thu và lợi nhuận từ việc cho thuê boardgame.
+`US_18`Với tư cách chủ cửa hàng, tôi muốn tạo báo cáo về doanh thu và lợi nhuận từ việc cho thuê boardgame. -- note để bỏ
 
-`US_19` Với tư cách chủ cửa hàng, tôi muốn nhận thông báo về các đơn hàng đặt cọc thuê mới để có thể xử lý và chuẩn bị hàng.
+`US_19` Với tư cách chủ cửa hàng, tôi muốn nhận thông báo về các đơn hàng đặt cọc thuê mới để có thể xử lý và chuẩn bị hàng. --note để bỏ
 
-`US_20` Với tư cách chủ cửa hàng, tôi muốn thấy danh sách lịch sử sản phẩm mà khách hàng đã thuê.
+`US_20` Với tư cách chủ cửa hàng, tôi muốn thấy danh sách lịch sử sản phẩm mà khách hàng đã thuê. 
 
 `US_21` Với tư cách chủ cửa hàng, tôi muốn thấy danh sách các sản phẩm mà 1 khách hàng chi tiết đang thuê .
+
+--thêm mới US
+`US_22` Với tư cách chủ cửa hàng, tôi cần xem quản lý sản phẩm nhanh chóng thông qua 2 tính năng: lọc (lọc theo còn và hết sản phẩm) và tìm kiếm.
+
+`US_23` Với tư cách chủ cửa hàng, tôi cần quản lý danh sách đơn đặt thuê theo trạng thái đơn hàng khác nhau: chưa thanh toán, đang thuê, đến hạn trả, đã trả. 
+
+`US_24` Với tư cách chủ cửa hàng, tôi cần tìm kiếm thông tin đơn hàng một cách nhanh chóng thông qua ID đơn hàng khách cung cấp khi đến cửa hàng.
+
 
 ***
 
