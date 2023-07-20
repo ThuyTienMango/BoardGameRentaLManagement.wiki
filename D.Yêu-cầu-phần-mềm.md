@@ -10,11 +10,11 @@
 # BẢNG YÊU CẦU BẢO MẬT CHO TỪNG CHỨC NĂNG
  |STT| Produc Backlog | Yêu cầu bảo mật |
 |------|--------|-----|
-|1| Hiển thị danh sách board game  | 1. Quyền truy cập dành cho  tất cả người dùng không cần đăng nhập  |                                             
-|2| Công cụ lọc và tìm kiếm board game | 1. Quyền truy cập dành cho  tất cả người dùng không cần đăng nhập  <br>  2. Bảo vệ thông tin tìm kiếm của người dùng  |                                             
-|3| Ghi nhận đặt thuê board game | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập <br> 2. Xác thực người dùng trước khi ghi nhận đặt thuê <br> 3. Bảo vệ thông tin cá nhân của khách hàng |                                             
-|4| Hồ sơ cá nhân khách hàng | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập <br> 2. Bảo vệ thông tin cá nhân của khách hàng <br>  3. Cung cấp cơ chế xác thực đảm bảo rằng chỉ khách hàng chính mới có thể truy cập và sửa đổi hồ sơ |                                                  
-|5| Quản lý doanh nghiệp | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập với tài khoản admin <br> 2. Quản lý quyền truy cập và phân quyền người dùng<br> 3. Bảo vệ thông tin doanh nghiệp và các hoạt động quản lý  |
+|1| Hiển thị danh sách board game  | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập  |                                             
+|2| Công cụ lọc và tìm kiếm board game | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập   |                                             
+|3| Ghi nhận đặt thuê board game | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập |                                             
+|4| Hồ sơ cá nhân khách hàng | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập |                                                  
+|5| Quản lý doanh nghiệp | 1. Quyền truy cập chỉ dành cho người dùng đã đăng nhập với tài khoản admin <br> 2. Quản lý quyền truy cập và phân quyền người dùng |
 
 
 
