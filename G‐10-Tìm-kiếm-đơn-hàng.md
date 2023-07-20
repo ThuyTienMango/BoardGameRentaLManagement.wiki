@@ -15,3 +15,8 @@ Thông tin sẽ được tìm theo ID:
 | 4 | Tiền điều kiện| Nhân viên doanh nghiệp đã đăng nhập để có quyền quản lý |
 | 5 | Hậu điều kiện| Nhân viên cửa hàng tìm được đơn hàng mình muốn tìm kiếm|
 | 6 | Luồng sự kiện chính| Nhân viên đăng nhập với tài khoản admin <br> Nhân viên vào mục Đơn hàng <br> 1. Nhân viên nhập tên ID đơn hàng muốn tìm kiếm <br> 2. Nhấn tìm kiếm <br> 3. Hệ thống lọc và hiện ra kết quả đơn hàng đó. <br> 4. Kết thúc usecase. |
+
+### Sequence Diagram
+![ffff](https://imgur.com/q8W5RIb.png)
+### Activity Diagram
+![yyyy](https://imgur.com/oKJMJIK.png)
