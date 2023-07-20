@@ -1,1 +1,17 @@
-# 
+# Tên usecase: Tìm kiếm đơn hàng
+
+### Mô tả:
+Chủ cửa hàng cần chức năng tìm kiếm để:
++ Tìm kiếm đơn hàng trong cửa hàng
+
+Thông tin sẽ được tìm theo ID:
++ Chủ cửa hàng nhập ID đơn hàng vào thanh tìm kiếm và tìm kiếm
+
+| STT | Tiêu đề | Nội dung |
+|--------------|-------|---|
+| 1 | Sự kiện kích hoạt| Nhân viên cửa hàng nhấn vào thanh công cụ tìm kiếm |
+| 2 | Actors | Nhân viên hoặc chủ cửa hàng|
+| 3 | Use-case liên quan|Đăng nhập, Quản lý đơn hàng |
+| 4 | Tiền điều kiện| Nhân viên doanh nghiệp đã đăng nhập để có quyền quản lý |
+| 5 | Hậu điều kiện| Nhân viên cửa hàng tìm được đơn hàng mình muốn tìm kiếm|
+| 6 | Luồng sự kiện chính| Nhân viên đăng nhập với tài khoản admin <br> Nhân viên vào mục Đơn hàng <br> 1. Nhân viên nhập tên ID đơn hàng muốn tìm kiếm <br> 2. Nhấn tìm kiếm <br> 3. Hệ thống lọc và hiện ra kết quả đơn hàng đó. <br> 4. Kết thúc usecase. |
