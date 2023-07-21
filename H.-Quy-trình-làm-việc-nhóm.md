@@ -158,6 +158,12 @@ Quyết định sẽ báo cáo vào ngày 22/07/2023 để đạt được sản
 # CUỘC HỌP NGÀY 18/7/2023
 ![](https://i.imgur.com/klwmsUf.png)
 ![](https://i.imgur.com/w0DMAVh.png)
+
+***
+# CUỘC HỌP NGÀY 19/7/2023
+![](https://i.imgur.com/ZZjkIUA.png)
+![](https://i.imgur.com/sXgLMur.png)
+![](https://i.imgur.com/RpAnxf8.png)
 				
 <!--EndFragment-->
 </body>
