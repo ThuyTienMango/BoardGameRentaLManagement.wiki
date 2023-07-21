@@ -24,19 +24,10 @@
 
 [8. Xem lịch sử thuê board game](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/F8.-Xem-l%E1%BB%8Bch-s%E1%BB%AD-thu%C3%AA-board-game)<br>
 
-[9. Thiết lập trạng thái đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G9.-Thi%E1%BA%BFt-l%E1%BA%ADp-tr%E1%BA%A1ng-th%C3%A1i-%C4%91%C6%A1n-h%C3%A0ng)<br>
-
-[10. Tìm kiếm đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9010-T%C3%ACm-ki%E1%BA%BFm-%C4%91%C6%A1n-h%C3%A0ng)<br>
-
-[11. Hiển thị danh sách khách hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9011:-Hi%E1%BB%83n-th%E1%BB%8B-danh-s%C3%A1ch-kh%C3%A1ch-h%C3%A0ng)<br>
-
-[12. Hiển thị thông tin chi tiết khách hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9012.-Hi%E1%BB%83n-th%E1%BB%8B-th%C3%B4ng-tin-chi-ti%E1%BA%BFt-kh%C3%A1ch-h%C3%A0ng)<br>
-
-[13. Tìm kiếm khách hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9013.-T%C3%ACm-ki%E1%BA%BFm-kh%C3%A1ch-h%C3%A0ng)<br>
 
 ## [Website quản lý doanh nghiệp](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G.-Website-qu%E1%BA%A3n-l%C3%BD-doanh-nghi%E1%BB%87p)
 
-[1. Quản lý sản phẩm](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G1.-Qu%E1%BA%A3n-l%C3%BD-s%E1%BA%A3n-ph%E1%BA%A9m)
+[1. Hiển thị danh sách sản phẩm](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G1.-Qu%E1%BA%A3n-l%C3%BD-s%E1%BA%A3n-ph%E1%BA%A9m)
 
 [2. Xem chi tiết sản phẩm](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G2.-Xem-chi-ti%E1%BA%BFt-s%E1%BA%A3n-ph%E1%BA%A9m)
 
@@ -48,9 +39,22 @@
 
 [6. Quản lý đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G6.-Qu%E1%BA%A3n-l%C3%BD-%C4%91%C6%A1n-h%C3%A0ng)
 
-[7. Xem chi tiết đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G7.-Xem-chi-ti%E1%BA%BFt-%C4%91%C6%A1n-h%C3%A0ng)
+[6. Tìm kiếm sản phẩm](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G6.-T%C3%ACm-ki%E1%BA%BFm-s%E1%BA%A3n-ph%E1%BA%A9m)
 
-[8. Thiết lập trạng thái đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G8.-Thi%E1%BA%BFt-l%E1%BA%ADp-tr%E1%BA%A1ng-th%C3%A1i-%C4%91%C6%A1n-h%C3%A0ng)
+[7. Thống kê danh sách đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G7.-Th%E1%BB%91ng-k%C3%AA-danh-s%C3%A1ch-%C4%91%C6%A1n-h%C3%A0ng)
+
+[8. Xem chi tiết đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G8.-Xem-chi-ti%E1%BA%BFt-%C4%91%C6%A1n-h%C3%A0ng)
+
+[9. Thiết lập trạng thái đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G9.-Thi%E1%BA%BFt-l%E1%BA%ADp-tr%E1%BA%A1ng-th%C3%A1i-%C4%91%C6%A1n-h%C3%A0ng)<br>
+
+[10. Tìm kiếm đơn hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9010-T%C3%ACm-ki%E1%BA%BFm-%C4%91%C6%A1n-h%C3%A0ng)<br>
+
+[11. Hiển thị danh sách khách hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9011:-Hi%E1%BB%83n-th%E1%BB%8B-danh-s%C3%A1ch-kh%C3%A1ch-h%C3%A0ng)<br>
+
+[12. Hiển thị thông tin chi tiết khách hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9012.-Hi%E1%BB%83n-th%E1%BB%8B-th%C3%B4ng-tin-chi-ti%E1%BA%BFt-kh%C3%A1ch-h%C3%A0ng)<br>
+
+[13. Tìm kiếm khách hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9013.-T%C3%ACm-ki%E1%BA%BFm-kh%C3%A1ch-h%C3%A0ng)<br>
+
 
 
 
