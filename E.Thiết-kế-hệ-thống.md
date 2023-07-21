@@ -5,4 +5,4 @@
 
 # Class Diagram
 ***
-![dđ](https://imgur.com/qGCT3Pm.png)
+![dđ](https://imgur.com/p4BRtR8.png)
