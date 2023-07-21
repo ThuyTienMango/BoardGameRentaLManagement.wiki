@@ -20,6 +20,18 @@ Thông báo: Xác nhận thông báo từ người dùng đã chắc chắn mu�
 | 2 | Thông báo | Để chắc chắn người dùng muốn xóa | Ok: Xóa <br> Hủy: Không xóa |
 
 ### Sequence diagram
-![ffff](https://imgur.com/VIUwwma.png)
+![ffff](https://imgur.com/VIUwwma.png) <br>
+Mô tả chi tiết: <br>
+Admin đăng nhập vào trình duyệt web sử dụng tài khoản admin.<br>
+Admin truy cập vào mục "Đơn hàng" trên giao diện quản lý.<br>
+Admin muốn xóa một đơn hàng vì một số lý do nào đó.<br>
+Admin chọn sticker thùng rác hoặc biểu tượng xóa để thực hiện xóa đơn hàng.<br>
+Máy chủ hiển thị thông báo "Bạn có chắc chắn muốn xóa đơn hàng? Bạn đã suy nghĩ kỹ chưa?" cho Admin.<br>
+Sau khi chắc chắn, Admin chọn "Xóa đơn hàng".<br>
+Máy chủ nhận yêu cầu xóa đơn hàng từ Admin.<br>
+Máy chủ xác nhận xóa đơn hàng và thực hiện xóa khỏi cơ sở dữ liệu.<br>
+Máy chủ cập nhật danh sách đơn hàng sau khi xóa sản phẩm.<br>
+Máy chủ gửi thông báo xóa đơn hàng thành công cho trình duyệt web.<br>
+Trình duyệt web nhận thông báo xóa đơn hàng thành công và hiển thị danh sách đơn hàng mới cho Admin.<br>
 ### Activity Diagram
 ![yyyy](https://imgur.com/quSkgEL.png)
