@@ -20,4 +20,6 @@ Thông báo: Xác nhận thông báo từ người dùng đã chắc chắn mu�
 | 2 | Thông báo | Để chắc chắn người dùng muốn xóa | Ok: Xóa <br> Hủy: Không xóa |
 
 ### Sequence diagram
+![ffff](https://imgur.com/VIUwwma.png)
 ### Activity Diagram
+![yyyy](https://imgur.com/quSkgEL.png)
