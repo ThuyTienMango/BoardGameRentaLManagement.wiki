@@ -154,10 +154,10 @@ Quyết định sẽ báo cáo vào ngày 22/07/2023 để đạt được sản
 - Thêm tính năng lọc và sắp xếp danh sách sản phẩm theo các thuộc tính khác nhau 
 - Nâng cấp tính năng thêm sản phẩm cho phép thêm nhiều ảnh sản phẩm 1 lúc 
 - Phát triển giao diện quản lý khách hàng đáp ứng 2 tính năng quản lý danh sách khách hàng và thông tin chi tiết của khách hàng"			
-			
-	
 ***
-
+# CUỘC HỌP NGÀY 18/7/2023
+![](https://i.imgur.com/klwmsUf.png)
+![](https://i.imgur.com/w0DMAVh.png)
 				
 <!--EndFragment-->
 </body>
