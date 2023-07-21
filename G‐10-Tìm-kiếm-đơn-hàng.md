@@ -14,7 +14,15 @@ Thông tin sẽ được tìm theo ID:
 | 3 | Use-case liên quan|Đăng nhập, Quản lý đơn hàng |
 | 4 | Tiền điều kiện| Nhân viên doanh nghiệp đã đăng nhập để có quyền quản lý |
 | 5 | Hậu điều kiện| Nhân viên cửa hàng tìm được đơn hàng mình muốn tìm kiếm|
-| 6 | Luồng sự kiện chính| Nhân viên đăng nhập với tài khoản admin <br> Nhân viên vào mục Đơn hàng <br> 1. Nhân viên nhập tên ID đơn hàng muốn tìm kiếm <br> 2. Nhấn tìm kiếm <br> 3. Hệ thống lọc và hiện ra kết quả đơn hàng đó. <br> 4. Kết thúc usecase. |
+| 6 | Luồng sự kiện chính| Nhân viên đăng nhập với tài khoản admin <br> Nhân viên vào mục Đơn hàng <br> 1. Nhân viên nhập tên ID đơn hàng muốn tìm kiếm <br> 2. Nhấn tìm kiếm <br> **3. Kết quả** <br> 3.1 Hệ thống lọc và hiện ra kết quả chi tiết nếu trùng id tìm thấy <br> 3.2 Hiển thị thông báo **Đơn hàng không tồn tại** nếu không tìm thấy. <br> 4. Kết thúc usecase. |
+
+### Bảng mô tả các thành phần trong màn hình
+![](https://i.imgur.com/PDb4xm9.png)
+| STT | Tên đối tượng | Chức năng |Điều kiện|
+|--------------|-------|---|---|
+| 1 | Thanh tìm kiếm |Nhập ID đơn hàng |Nhập chính xác từng kí tự |
+| 2 | Sticker tìm kiếm |Nhấn vào để tìm kiếm có thể thay thế bằng cách nhấn OK | Đã nhập ID muốn tìm kiếm|
+
 
 ### Sequence Diagram
 ![ffff](https://imgur.com/q8W5RIb.png) <br>
