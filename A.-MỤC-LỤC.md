@@ -55,6 +55,8 @@
 
 [13. Tìm kiếm khách hàng](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/G%E2%80%9013.-T%C3%ACm-ki%E1%BA%BFm-kh%C3%A1ch-h%C3%A0ng)<br>
 
+## [Quy trình làm việc nhóm ](https://github.com/ThuyTienMango/BoardGameRentaLManagement/wiki/H.-Quy-tr%C3%ACnh-l%C3%A0m-vi%E1%BB%87c-nh%C3%B3m)
+
 
 
 
